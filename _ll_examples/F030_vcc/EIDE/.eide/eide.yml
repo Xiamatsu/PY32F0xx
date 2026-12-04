@@ -45,6 +45,8 @@ targets:
       libList:
         - ../../../Drivers/PY32F0xx_HAL_Driver/Src
     excludeList: []
+    settings:
+      debugger: cortex-debug
     toolchain: GCC
     toolchainConfigMap:
       GCC:
@@ -115,12 +117,14 @@ targets:
       incList:
         - ../Inc
         - ../BSP
-        - ../../../Drivers/CMSIS/Include
-        - ../../../Drivers/CMSIS/Device/PY32F0xx/Include
+        - ../System/Core
+        - ../System
         - ../../../Drivers/PY32F0xx_HAL_Driver/Inc
       libList:
         - ../../../Drivers/PY32F0xx_HAL_Driver/Src
     excludeList: []
+    settings:
+      debugger: cortex-debug
     toolchain: GCC
     toolchainConfigMap:
       GCC:
@@ -183,4 +187,4 @@ targets:
         otherCmds: '"--pack=..\..\..\Packs\PY32F0xx_DFP.pack"'
         speed: 4M
         targetName: PY32F030x6
-    uploader: pyOCD
+    uploader: JLink

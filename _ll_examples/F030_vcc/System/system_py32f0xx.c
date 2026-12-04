@@ -140,7 +140,8 @@ void SystemCoreClockUpdate(void)             /* Get Core Clock Frequency      */
 void SystemInit(void)
 {
   /* Set the HSI clock to 8MHz by default */
-  RCC->ICSCR = (RCC->ICSCR & 0xFFFF0000) | (0x1 << 13) | ((*(uint32_t *)(0x1FFF0F04)) & 0x1FFF);
+  //RCC->ICSCR = (RCC->ICSCR & 0xFFFF0000) | (0x1 << 13) | ((*(uint32_t *)(0x1FFF0F10)) & 0x1FFF);
+  RCC->ICSCR = (RCC->ICSCR & 0xFFFF0000) | (*(uint16_t *)(0x1FFF0F10));
 
   /* Set the LSI clock to 32.768KHz by default */
   RCC->ICSCR = (RCC->ICSCR & 0xFE00FFFF) | (((*(uint32_t *)(0x1FFF0FA4)) & 0x1FF) << RCC_ICSCR_LSI_TRIM_Pos);

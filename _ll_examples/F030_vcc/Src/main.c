@@ -117,7 +117,7 @@ int main(void)
 
     if(ADC_Vdd==0)ADC_Vdd=1;
     
-    printf("VREF_C=0x%04X ADC=%u Vdd=%umv\n", VREF_CAL, ADC_Vdd, K_Vdd / ADC_Vdd);
+    printf("VREF_C=0x%04X ADC=%u Vdd=%lu mv\n\r", VREF_CAL, ADC_Vdd, K_Vdd / ADC_Vdd);
   }
 }
 

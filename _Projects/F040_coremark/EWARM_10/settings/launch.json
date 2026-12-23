@@ -1,0 +1,73 @@
+{
+   "configurations" : [
+      {
+         "args" : [],
+         "download" : {
+            "deviceMacros" : [],
+            "flashLoader" : "$TOOLKIT_DIR$/config/flashloader/Puya/FlashPY32F040xB.board",
+            "performMassErase" : false,
+            "suppressAllDownloads" : false,
+            "suppressProgramDownload" : false,
+            "verifyAllDownloads" : false
+         },
+         "driver" : "J-Link/J-Trace",
+         "driverOptions" : [
+            "--endian=little",
+            "--cpu=Cortex-M0+",
+            "--fpu=None",
+            "-p",
+            "$TOOLKIT_DIR$/config/debugger/Puya/PY32F040xB.ddf",
+            "--semihosting",
+            "--device=PY32F040xB",
+            "--jlink_reset_strategy=0,0",
+            "--drv_interface=SWD",
+            "--drv_catch_exceptions=0x000",
+            "--drv_interface_speed=auto",
+            "--jlink_initial_speed=1000",
+            "--drv_communication=USB0"
+         ],
+         "handleCRunEvents" : false,
+         "leaveTargetRunning" : false,
+         "name" : "F040_coremark - Debug",
+         "plugins" : [],
+         "program" : "$PROJ_DIR$/Debug/Exe/F040_coremark.out",
+         "projectPath" : "C:\\MCU\\PY32\\PY32xx\\_examples\\F040_coremark\\EWARM_10\\F040_coremark.ewp",
+         "request" : "launch",
+         "setupMacros" : [],
+         "stopOnSymbol" : "main",
+         "target" : "arm",
+         "type" : "cspy",
+         "workbenchPath" : "C:\\iar\\ewarm-10.10.2"
+      },
+      {
+         "args" : [],
+         "download" : {
+            "deviceMacros" : [],
+            "performMassErase" : false,
+            "suppressAllDownloads" : false,
+            "suppressProgramDownload" : false,
+            "verifyAllDownloads" : false
+         },
+         "driver" : "Simulator",
+         "driverOptions" : [
+            "--endian=little",
+            "--cpu=Cortex-M3",
+            "--fpu=None",
+            "--semihosting=none",
+            "--multicore_nr_of_cores=1"
+         ],
+         "handleCRunEvents" : false,
+         "leaveTargetRunning" : false,
+         "name" : "F040_coremark - Release",
+         "plugins" : [],
+         "program" : "$PROJ_DIR$/Release/Exe/F040_coremark.out",
+         "projectPath" : "C:\\MCU\\PY32\\PY32xx\\_examples\\F040_coremark\\EWARM_10\\F040_coremark.ewp",
+         "request" : "launch",
+         "setupMacros" : [],
+         "stopOnSymbol" : "main",
+         "target" : "arm",
+         "type" : "cspy",
+         "workbenchPath" : "C:\\iar\\ewarm-10.10.2"
+      }
+   ]
+}

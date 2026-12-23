@@ -1,0 +1,77 @@
+{
+   "configurations" : [
+      {
+         "args" : [],
+         "download" : {
+            "deviceMacros" : [],
+            "flashLoader" : "$TOOLKIT_DIR$/config/flashloader/Puya/FlashPY32F002Bx5.board",
+            "performMassErase" : false,
+            "suppressAllDownloads" : false,
+            "suppressProgramDownload" : false,
+            "verifyAllDownloads" : false
+         },
+         "driver" : "CMSIS DAP",
+         "driverOptions" : [
+            "--endian=little",
+            "--cpu=Cortex-M0+",
+            "--fpu=None",
+            "-p",
+            "$TOOLKIT_DIR$/config/debugger/Puya/PY32F002Bx5.ddf",
+            "--semihosting",
+            "--device=PY32F002Bx5",
+            "--multicore_nr_of_cores=1",
+            "--jet_probe=cmsisdap",
+            "--jet_standard_reset=3,0,0",
+            "--reset_style=\"0,-,0,Disabled (no reset)\"",
+            "--reset_style=\"1,-,0,Software\"",
+            "--reset_style=\"2,-,0,Hardware\"",
+            "--reset_style=\"3,-,1,Core\"",
+            "--reset_style=\"4,-,0,System\"",
+            "--drv_interface=SWD",
+            "--drv_catch_exceptions=0xff0"
+         ],
+         "handleCRunEvents" : false,
+         "leaveTargetRunning" : false,
+         "name" : "F002B_Coremark - Debug",
+         "plugins" : [],
+         "program" : "$PROJ_DIR$/Debug/Exe/F002B_Coremark.out",
+         "projectPath" : "C:\\MCU\\PY32\\PY32xx\\_examples\\F002B_coremark\\EWARM_10\\F002B_Coremark.ewp",
+         "request" : "launch",
+         "setupMacros" : [],
+         "stopOnSymbol" : "main",
+         "target" : "arm",
+         "type" : "cspy",
+         "workbenchPath" : "C:\\iar\\ewarm-10.10.2"
+      },
+      {
+         "args" : [],
+         "download" : {
+            "deviceMacros" : [],
+            "performMassErase" : false,
+            "suppressAllDownloads" : false,
+            "suppressProgramDownload" : false,
+            "verifyAllDownloads" : false
+         },
+         "driver" : "Simulator",
+         "driverOptions" : [
+            "--endian=little",
+            "--cpu=Cortex-M3",
+            "--fpu=None",
+            "--semihosting=none",
+            "--multicore_nr_of_cores=1"
+         ],
+         "handleCRunEvents" : false,
+         "leaveTargetRunning" : false,
+         "name" : "F002B_Coremark - Release",
+         "plugins" : [],
+         "program" : "$PROJ_DIR$/Release/Exe/F002B_Coremark.out",
+         "projectPath" : "C:\\MCU\\PY32\\PY32xx\\_examples\\F002B_coremark\\EWARM_10\\F002B_Coremark.ewp",
+         "request" : "launch",
+         "setupMacros" : [],
+         "stopOnSymbol" : "main",
+         "target" : "arm",
+         "type" : "cspy",
+         "workbenchPath" : "C:\\iar\\ewarm-10.10.2"
+      }
+   ]
+}

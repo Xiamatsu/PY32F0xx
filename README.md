@@ -22,12 +22,17 @@
 ├── Packs                      # файлы описания MCU для Keil и отладки  
 ├── STK_LL_Projects            # стандартные примеры StartKit для LL библиотеки
 ├── SVD                        # файлы описания MCU для отладки  
-├── _ll_examples               # примеры и шаблоны с использованием LL библиотеки
+├── _Projects                  # примеры и шаблоны независимые для Keil, IAR, VSCode
+│   ├── F002B_coremark           # стандартный тест Coremark (удалось запустить 24K Flash, 3K RAM)   
+│   ├── F030_coremark            # стандартный тест Coremark   
+│   ├── F040_coremark            # стандартный тест Coremark (есть запуск в RAM)   
+│   └── Test_System_Flash        # Библиотека и пример работы с SystemFlash (Boot rewrite) 
+├── LL_projects                # примеры и шаблоны с использованием LL библиотеки
 │   ├── F002B_vcc_temp           # измерение Vcc и температуры (UART TX - PB4)   
 │   ├── F002B_vcc_temp_so8       # измерение Vcc и температуры (UART TX - PA7)   
 │   ├── LPTIM_WakeUp             # тестирование deepsleep режима + LPTIM  (LED - PA0) (F030)   
 │   └── F030_vcc                 # (в разработке)
-├── _mini_examples             # примеры и шаблоны чисто на CMSIS
+├── CMSIS_projects             # примеры и шаблоны чисто на CMSIS
 │   ├── F002B_Blink              # (в разработке)   
 │   ├── F002B_LPx                # старт с HSI-min -> LSI и тестирование Flash Sleep     
 │   ├── F030_Blink               # (в разработке)

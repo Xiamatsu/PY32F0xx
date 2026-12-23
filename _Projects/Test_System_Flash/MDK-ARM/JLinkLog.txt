@@ -1,0 +1,2185 @@
+T3BD4 000:161.961   SEGGER J-Link V8.16 Log File
+T3BD4 000:162.053   DLL Compiled: Feb 26 2025 12:07:26
+T3BD4 000:162.059   Logging started @ 2026-12-23 12:28
+T3BD4 000:162.064   Process: C:\Users\User\AppData\Local\Arm\Keil\UV4\UV4.exe
+T3BD4 000:162.074 - 162.069ms 
+T3BD4 000:162.082 JLINK_SetWarnOutHandler(...)
+T3BD4 000:162.087 - 0.006ms 
+T3BD4 000:162.094 JLINK_OpenEx(...)
+T3BD4 000:166.147   Firmware: J-Link OB-STM32F072-CortexM compiled Jan  7 2019 14:09:37
+T3BD4 000:167.025   Firmware: J-Link OB-STM32F072-CortexM compiled Jan  7 2019 14:09:37
+T3BD4 000:167.167   Decompressing FW timestamp took 118 us
+T3BD4 000:171.608   Hardware: V1.00
+T3BD4 000:171.626   S/N: 4294967295
+T3BD4 000:171.633   OEM: SEGGER
+T3BD4 000:171.641   Feature(s): RDI, FlashBP, FlashDL, JFlash, GDB
+T3BD4 000:172.526   Bootloader: (FW returned invalid version)
+T3BD4 000:173.585   TELNET listener socket opened on port 19021
+T3BD4 000:173.730   WEBSRV WEBSRV_Init(): Starting webserver thread(s)
+T3BD4 000:173.890   WEBSRV Webserver running on local port 19080
+T3BD4 000:173.985   Looking for J-Link GUI Server exe at: C:\Users\User\AppData\Local\Arm\Keil\ARM\Segger\JLinkGUIServer.exe
+T3BD4 000:174.066   Looking for J-Link GUI Server exe at: C:\Program Files\SEGGER\JLink_V936\JLinkGUIServer.exe
+T3BD4 000:174.095   Forking J-Link GUI Server: C:\Program Files\SEGGER\JLink_V936\JLinkGUIServer.exe
+T3BD4 000:193.627   J-Link GUI Server info: "J-Link GUI server V9.36 "
+T3BD4 000:195.692 - 33.592ms returns "O.K."
+T3BD4 000:195.726 JLINK_GetEmuCaps()
+T3BD4 000:195.735 - 0.006ms returns 0xB8EA5A33
+T3BD4 000:195.742 JLINK_TIF_GetAvailable(...)
+T3BD4 000:195.999 - 0.257ms 
+T3BD4 000:196.017 JLINK_SetErrorOutHandler(...)
+T3BD4 000:196.022 - 0.005ms 
+T3BD4 000:196.038 JLINK_ExecCommand("ProjectFile = "C:\MCU\PY32\PY32xx\_examples\Test_sys\MDK-ARM\JLinkSettings.ini"", ...). 
+T3BD4 000:206.684   XML file found at: C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\HC32_Devices.xml
+T3BD4 000:207.269   C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\HC32_Devices.xml evaluated successfully.
+T3BD4 000:207.281     Device entry created:  HC32L176
+T3BD4 000:207.288       ChipInfo:
+T3BD4 000:207.296         Vendor:          HDSC
+T3BD4 000:207.304         Name:            HC32L176
+T3BD4 000:207.312         WorkRAMAddr:     0x20000000
+T3BD4 000:207.320         WorkRAMSize:     0x00002000
+T3BD4 000:207.328         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:207.336       FlashBankInfo:
+T3BD4 000:207.344         Name:            Flash_128K
+T3BD4 000:207.396         AlwaysPresent:   1
+T3BD4 000:207.406         LoaderInfo:
+T3BD4 000:207.414           Name:            Flash_128K
+T3BD4 000:207.421           MaxSize:         0x00020000
+T3BD4 000:207.429           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32L17X_128K.FLM
+T3BD4 000:207.437           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:207.460     Device entry created:  HC32L136
+T3BD4 000:207.465       ChipInfo:
+T3BD4 000:207.473         Vendor:          HDSC
+T3BD4 000:207.480         Name:            HC32L136
+T3BD4 000:207.488         WorkRAMAddr:     0x20000000
+T3BD4 000:207.496         WorkRAMSize:     0x00002000
+T3BD4 000:207.504         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:207.511       FlashBankInfo:
+T3BD4 000:207.519         Name:            Flash_64K
+T3BD4 000:207.563         AlwaysPresent:   1
+T3BD4 000:207.573         LoaderInfo:
+T3BD4 000:207.580           Name:            Flash_64K
+T3BD4 000:207.588           MaxSize:         0x00010000
+T3BD4 000:207.596           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32L136_64K.FLM
+T3BD4 000:207.604           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:207.617     Device entry created:  HC32L130
+T3BD4 000:207.623       ChipInfo:
+T3BD4 000:207.630         Vendor:          HDSC
+T3BD4 000:207.638         Name:            HC32L130
+T3BD4 000:207.645         WorkRAMAddr:     0x20000000
+T3BD4 000:207.653         WorkRAMSize:     0x00002000
+T3BD4 000:207.709         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:207.717       FlashBankInfo:
+T3BD4 000:207.724         Name:            Flash_64K
+T3BD4 000:207.776         AlwaysPresent:   1
+T3BD4 000:207.786         LoaderInfo:
+T3BD4 000:207.793           Name:            Flash_64K
+T3BD4 000:207.801           MaxSize:         0x00010000
+T3BD4 000:207.809           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32L130_64K.FLM
+T3BD4 000:207.816           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:207.829     Device entry created:  HC32F030
+T3BD4 000:207.835       ChipInfo:
+T3BD4 000:207.842         Vendor:          HDSC
+T3BD4 000:207.850         Name:            HC32F030
+T3BD4 000:207.857         WorkRAMAddr:     0x20000000
+T3BD4 000:207.865         WorkRAMSize:     0x00002000
+T3BD4 000:207.873         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:207.880       FlashBankInfo:
+T3BD4 000:207.888         Name:            Flash_64K
+T3BD4 000:207.931         AlwaysPresent:   1
+T3BD4 000:207.940         LoaderInfo:
+T3BD4 000:207.948           Name:            Flash_64K
+T3BD4 000:207.955           MaxSize:         0x00010000
+T3BD4 000:207.963           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32F030_64K.FLM
+T3BD4 000:207.970           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:207.984     Device entry created:  HC32L110x4
+T3BD4 000:207.989       ChipInfo:
+T3BD4 000:207.996         Vendor:          HDSC
+T3BD4 000:208.004         Name:            HC32L110x4
+T3BD4 000:208.011         WorkRAMAddr:     0x20000000
+T3BD4 000:208.019         WorkRAMSize:     0x00000800
+T3BD4 000:208.027         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:208.034       FlashBankInfo:
+T3BD4 000:208.042         Name:            Flash_16K
+T3BD4 000:208.085         AlwaysPresent:   1
+T3BD4 000:208.094         LoaderInfo:
+T3BD4 000:208.101           Name:            Flash_16K
+T3BD4 000:208.109           MaxSize:         0x00004000
+T3BD4 000:208.117           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\HC32L110B4_C4.FLM
+T3BD4 000:208.124           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:208.134     Device entry created:  HC32L110x6
+T3BD4 000:208.139       ChipInfo:
+T3BD4 000:208.146         Vendor:          HDSC
+T3BD4 000:208.154         Name:            HC32L110x6
+T3BD4 000:208.162         WorkRAMAddr:     0x20000000
+T3BD4 000:208.169         WorkRAMSize:     0x00001000
+T3BD4 000:208.177         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:208.184       FlashBankInfo:
+T3BD4 000:208.192         Name:            Flash_32K
+T3BD4 000:208.234         AlwaysPresent:   1
+T3BD4 000:208.243         LoaderInfo:
+T3BD4 000:208.250           Name:            Flash_32K
+T3BD4 000:208.258           MaxSize:         0x00008000
+T3BD4 000:208.266           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\HC32L110B6_C6.FLM
+T3BD4 000:208.273           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:208.282     Device entry created:  HC32F003
+T3BD4 000:208.287       ChipInfo:
+T3BD4 000:208.295         Vendor:          HDSC
+T3BD4 000:208.302         Name:            HC32F003
+T3BD4 000:208.310         WorkRAMAddr:     0x20000000
+T3BD4 000:208.317         WorkRAMSize:     0x00000800
+T3BD4 000:208.325         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:208.332       FlashBankInfo:
+T3BD4 000:208.340         Name:            Flash_16K
+T3BD4 000:208.390         AlwaysPresent:   1
+T3BD4 000:208.400         LoaderInfo:
+T3BD4 000:208.407           Name:            Flash_16K
+T3BD4 000:208.415           MaxSize:         0x00004000
+T3BD4 000:208.423           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\HC32F003.FLM
+T3BD4 000:208.430           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:208.444     Device entry created:  HC32F005
+T3BD4 000:208.449       ChipInfo:
+T3BD4 000:208.456         Vendor:          HDSC
+T3BD4 000:208.467         Name:            HC32F005
+T3BD4 000:208.474         WorkRAMAddr:     0x20000000
+T3BD4 000:208.482         WorkRAMSize:     0x00001000
+T3BD4 000:208.489         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:208.497       FlashBankInfo:
+T3BD4 000:208.504         Name:            Flash_32K
+T3BD4 000:208.550         AlwaysPresent:   1
+T3BD4 000:208.559         LoaderInfo:
+T3BD4 000:208.567           Name:            Flash_32K
+T3BD4 000:208.574           MaxSize:         0x00008000
+T3BD4 000:208.582           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\HC32F005.FLM
+T3BD4 000:208.590           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:208.599     Device entry created:  HC32L15
+T3BD4 000:208.605       ChipInfo:
+T3BD4 000:208.612         Vendor:          HDSC
+T3BD4 000:208.619         Name:            HC32L15
+T3BD4 000:208.627         WorkRAMAddr:     0x20000000
+T3BD4 000:208.635         WorkRAMSize:     0x00001800
+T3BD4 000:208.642         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:208.650       FlashBankInfo:
+T3BD4 000:208.657         Name:            Flash_128K
+T3BD4 000:208.699         AlwaysPresent:   1
+T3BD4 000:208.708         LoaderInfo:
+T3BD4 000:208.715           Name:            Flash_128K
+T3BD4 000:208.723           MaxSize:         0x00020000
+T3BD4 000:208.730           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\HC32L15.FLM
+T3BD4 000:208.738           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:208.750     Device entry created:  HC32F_M14
+T3BD4 000:208.757       ChipInfo:
+T3BD4 000:208.765         Vendor:          HDSC
+T3BD4 000:208.773         Name:            HC32F_M14
+T3BD4 000:208.780         WorkRAMAddr:     0x20000000
+T3BD4 000:208.788         WorkRAMSize:     0x00002000
+T3BD4 000:208.796         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:208.803       FlashBankInfo:
+T3BD4 000:208.810         Name:            Flash_128K
+T3BD4 000:208.856         AlwaysPresent:   1
+T3BD4 000:208.865         LoaderInfo:
+T3BD4 000:208.872           Name:            Flash_128K
+T3BD4 000:208.880           MaxSize:         0x00020000
+T3BD4 000:208.888           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\HC32F_M14.FLM
+T3BD4 000:208.895           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:208.909     Device entry modified: HC32L19x
+T3BD4 000:208.922       FlashBankInfo:
+T3BD4 000:208.930         Name:            Flash_256K
+T3BD4 000:208.973         AlwaysPresent:   1
+T3BD4 000:208.983         LoaderInfo:
+T3BD4 000:208.990           Name:            Flash_256K
+T3BD4 000:208.998           MaxSize:         0x00040000
+T3BD4 000:209.005           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32L19X_256K.FLM
+T3BD4 000:209.013           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:209.022     Device entry created:  HC32F19x
+T3BD4 000:209.027       ChipInfo:
+T3BD4 000:209.034         Vendor:          HDSC
+T3BD4 000:209.041         Name:            HC32F19x
+T3BD4 000:209.049         WorkRAMAddr:     0x20000000
+T3BD4 000:209.057         WorkRAMSize:     0x00008000
+T3BD4 000:209.064         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:209.072       FlashBankInfo:
+T3BD4 000:209.079         Name:            Flash_256K
+T3BD4 000:209.121         AlwaysPresent:   1
+T3BD4 000:209.130         LoaderInfo:
+T3BD4 000:209.138           Name:            Flash_256K
+T3BD4 000:209.145           MaxSize:         0x00040000
+T3BD4 000:209.153           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32F19X_256K.FLM
+T3BD4 000:209.161           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:209.175     Device entry created:  HC32F17x
+T3BD4 000:209.180       ChipInfo:
+T3BD4 000:209.187         Vendor:          HDSC
+T3BD4 000:209.195         Name:            HC32F17x
+T3BD4 000:209.202         WorkRAMAddr:     0x20000000
+T3BD4 000:209.210         WorkRAMSize:     0x00004000
+T3BD4 000:209.221         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:209.228       FlashBankInfo:
+T3BD4 000:209.236         Name:            Flash_128K
+T3BD4 000:209.279         AlwaysPresent:   1
+T3BD4 000:209.288         LoaderInfo:
+T3BD4 000:209.295           Name:            Flash_128K
+T3BD4 000:209.303           MaxSize:         0x00020000
+T3BD4 000:209.311           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32F17X_128K.FLM
+T3BD4 000:209.318           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:209.332     Device entry created:  HC32L17x
+T3BD4 000:209.338       ChipInfo:
+T3BD4 000:209.345         Vendor:          HDSC
+T3BD4 000:209.352         Name:            HC32L17x
+T3BD4 000:209.360         WorkRAMAddr:     0x20000000
+T3BD4 000:209.367         WorkRAMSize:     0x00004000
+T3BD4 000:209.375         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:209.383       FlashBankInfo:
+T3BD4 000:209.390         Name:            Flash_128K
+T3BD4 000:209.431         AlwaysPresent:   1
+T3BD4 000:209.440         LoaderInfo:
+T3BD4 000:209.448           Name:            Flash_128K
+T3BD4 000:209.455           MaxSize:         0x00020000
+T3BD4 000:209.463           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32L17X_128K.FLM
+T3BD4 000:209.470           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:209.480     Device entry created:  HC32F072
+T3BD4 000:209.485       ChipInfo:
+T3BD4 000:209.493         Vendor:          HDSC
+T3BD4 000:209.500         Name:            HC32F072
+T3BD4 000:209.507         WorkRAMAddr:     0x20000000
+T3BD4 000:209.515         WorkRAMSize:     0x00004000
+T3BD4 000:209.523         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:209.530       FlashBankInfo:
+T3BD4 000:209.537         Name:            Flash_128K
+T3BD4 000:209.579         AlwaysPresent:   1
+T3BD4 000:209.587         LoaderInfo:
+T3BD4 000:209.595           Name:            Flash_128K
+T3BD4 000:209.602           MaxSize:         0x00020000
+T3BD4 000:209.610           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32F072_128K.FLM
+T3BD4 000:209.618           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:209.631     Device entry created:  HC32L07X
+T3BD4 000:209.636       ChipInfo:
+T3BD4 000:209.644         Vendor:          HDSC
+T3BD4 000:209.651         Name:            HC32L07X
+T3BD4 000:209.659         WorkRAMAddr:     0x20000000
+T3BD4 000:209.666         WorkRAMSize:     0x00004000
+T3BD4 000:209.674         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:209.681       FlashBankInfo:
+T3BD4 000:209.688         Name:            Flash_128K
+T3BD4 000:209.745         AlwaysPresent:   1
+T3BD4 000:209.756         LoaderInfo:
+T3BD4 000:209.763           Name:            Flash_128K
+T3BD4 000:209.771           MaxSize:         0x00020000
+T3BD4 000:209.779           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32L07X_128K.FLM
+T3BD4 000:209.786           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:209.796     Device entry created:  HC32F120
+T3BD4 000:209.801       ChipInfo:
+T3BD4 000:209.808         Vendor:          HDSC
+T3BD4 000:209.816         Name:            HC32F120
+T3BD4 000:209.823         WorkRAMAddr:     0x20000000
+T3BD4 000:209.831         WorkRAMSize:     0x00001000
+T3BD4 000:209.839         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:209.846       FlashBankInfo:
+T3BD4 000:209.854         Name:            Flash_64K
+T3BD4 000:209.897         AlwaysPresent:   1
+T3BD4 000:209.907         LoaderInfo:
+T3BD4 000:209.914           Name:            Flash_64K
+T3BD4 000:209.921           MaxSize:         0x00010000
+T3BD4 000:209.929           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\HC32F120.FLM
+T3BD4 000:209.937           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:209.950     Device entry created:  HC32M120
+T3BD4 000:209.955       ChipInfo:
+T3BD4 000:209.963         Vendor:          HDSC
+T3BD4 000:209.994         Name:            HC32M120
+T3BD4 000:210.001         WorkRAMAddr:     0x20000000
+T3BD4 000:210.009         WorkRAMSize:     0x00001000
+T3BD4 000:210.017         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:210.025       FlashBankInfo:
+T3BD4 000:210.034         Name:            Flash_32K
+T3BD4 000:210.081         AlwaysPresent:   1
+T3BD4 000:210.090         LoaderInfo:
+T3BD4 000:210.098           Name:            Flash_32K
+T3BD4 000:210.105           MaxSize:         0x00008000
+T3BD4 000:210.113           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\HC32M120.FLM
+T3BD4 000:210.121           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:210.629   XML file found at: C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\OptionBytes\P0061.xml
+T3BD4 000:211.336   XML file found at: C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\OptionBytes\P0063.xml
+T3BD4 000:212.031   XML file found at: C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\OptionBytes\P0064.xml
+T3BD4 000:212.736   XML file found at: C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\OptionBytes\P0067.xml
+T3BD4 000:213.449   XML file found at: C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\OptionBytes\P0068.xml
+T3BD4 000:214.194   XML file found at: C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\OptionBytes\P0088.xml
+T3BD4 000:214.960   XML file found at: C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\OptionBytes\P0100.xml
+T3BD4 000:215.683   XML file found at: C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\OptionBytes\P0102.xml
+T3BD4 000:216.428   XML file found at: C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\OptionBytes\P0103.xml
+T3BD4 000:217.193   XML file found at: C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\OptionBytes\P0106.xml
+T3BD4 000:217.961   XML file found at: C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\OptionBytes\P0107.xml
+T3BD4 000:218.933   XML file found at: C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\OptionBytes\P0108.xml
+T3BD4 000:223.467   XML file found at: C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PY32_Devices.xml
+T3BD4 000:224.195   C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PY32_Devices.xml evaluated successfully.
+T3BD4 000:224.210     Device entry created:  MS32C001Bx4
+T3BD4 000:224.217       ChipInfo:
+T3BD4 000:224.225         Vendor:          Puya
+T3BD4 000:224.233         Name:            MS32C001Bx4
+T3BD4 000:224.241         WorkRAMAddr:     0x20000000
+T3BD4 000:224.249         WorkRAMSize:     0x00000800
+T3BD4 000:224.257         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:224.265       FlashBankInfo:
+T3BD4 000:224.273         Name:            MAIN_FLASH
+T3BD4 000:224.281         BaseAddr:        0x08000000
+T3BD4 000:224.333         AlwaysPresent:   1
+T3BD4 000:224.342         LoaderInfo:
+T3BD4 000:224.350           Name:            MAIN_FLASH
+T3BD4 000:224.357           MaxSize:         0x00004000
+T3BD4 000:224.365           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\MS32C0\PY107xx_16.FLM
+T3BD4 000:224.373           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:224.381       FlashBankInfo:
+T3BD4 000:224.389         Name:            OB_FLASH
+T3BD4 000:224.397         BaseAddr:        0x1FFF0040
+T3BD4 000:224.447         AlwaysPresent:   1
+T3BD4 000:224.456         LoaderInfo:
+T3BD4 000:224.464           Name:            OB_FLASH
+T3BD4 000:224.471           MaxSize:         0x00000040
+T3BD4 000:224.479           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\MS32C0\PY107xx_OB.FLM
+T3BD4 000:224.487           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:224.494       FlashBankInfo:
+T3BD4 000:224.501         Name:            OTP_FLASH
+T3BD4 000:224.509         BaseAddr:        0x1FFF01C0
+T3BD4 000:224.550         AlwaysPresent:   1
+T3BD4 000:224.559         LoaderInfo:
+T3BD4 000:224.567           Name:            OTP_FLASH
+T3BD4 000:224.574           MaxSize:         0x00000040
+T3BD4 000:224.589           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\MS32C0\PY107xx_OTP.FLM
+T3BD4 000:224.596           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:224.630     Device entry created:  PY32E407xE
+T3BD4 000:224.635       ChipInfo:
+T3BD4 000:224.643         Vendor:          Puya
+T3BD4 000:224.650         Name:            PY32E407xE
+T3BD4 000:224.658         WorkRAMAddr:     0x20000000
+T3BD4 000:224.666         WorkRAMSize:     0x00018000
+T3BD4 000:224.674         Core:            JLINK_CORE_CORTEX_M4
+T3BD4 000:224.682       FlashBankInfo:
+T3BD4 000:224.689         Name:            MAIN_FLASH
+T3BD4 000:224.696         BaseAddr:        0x08000000
+T3BD4 000:224.742         AlwaysPresent:   1
+T3BD4 000:224.754         LoaderInfo:
+T3BD4 000:224.764           Name:            MAIN_FLASH
+T3BD4 000:224.772           MaxSize:         0x00080000
+T3BD4 000:224.780           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32E4\PY32E407xx_512.FLM
+T3BD4 000:224.788           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:224.796       FlashBankInfo:
+T3BD4 000:224.803         Name:            OB_FLASH
+T3BD4 000:224.810         BaseAddr:        0x1FFF7400
+T3BD4 000:224.855         AlwaysPresent:   1
+T3BD4 000:224.864         LoaderInfo:
+T3BD4 000:224.872           Name:            OB_FLASH
+T3BD4 000:224.879           MaxSize:         0x00000020
+T3BD4 000:224.887           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32E4\PY32E407xx_OPT.FLM
+T3BD4 000:224.895           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:224.902       FlashBankInfo:
+T3BD4 000:224.909         Name:            OTP_FLASH
+T3BD4 000:224.917         BaseAddr:        0x1FFF7000
+T3BD4 000:224.958         AlwaysPresent:   1
+T3BD4 000:224.967         LoaderInfo:
+T3BD4 000:224.974           Name:            OTP_FLASH
+T3BD4 000:224.982           MaxSize:         0x00000400
+T3BD4 000:224.990           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32E4\PY32E407xx_OTP.FLM
+T3BD4 000:224.997           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:225.008     Device entry created:  PY32F002Ax5
+T3BD4 000:225.013       ChipInfo:
+T3BD4 000:225.020         Vendor:          Puya
+T3BD4 000:225.028         Name:            PY32F002Ax5
+T3BD4 000:225.035         WorkRAMAddr:     0x20000000
+T3BD4 000:225.043         WorkRAMSize:     0x00000C00
+T3BD4 000:225.050         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:225.058       FlashBankInfo:
+T3BD4 000:225.065         Name:            MAIN_FLASH
+T3BD4 000:225.073         BaseAddr:        0x08000000
+T3BD4 000:225.115         AlwaysPresent:   1
+T3BD4 000:225.124         LoaderInfo:
+T3BD4 000:225.131           Name:            MAIN_FLASH
+T3BD4 000:225.139           MaxSize:         0x00005000
+T3BD4 000:225.147           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F002Axx_20.FLM
+T3BD4 000:225.154           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:225.162       FlashBankInfo:
+T3BD4 000:225.169         Name:            OB_FLASH
+T3BD4 000:225.177         BaseAddr:        0x1FFF0E80
+T3BD4 000:225.218         AlwaysPresent:   1
+T3BD4 000:225.226         LoaderInfo:
+T3BD4 000:225.234           Name:            OB_FLASH
+T3BD4 000:225.241           MaxSize:         0x00000010
+T3BD4 000:225.249           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F002Axx_OPT.FLM
+T3BD4 000:225.257           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:225.267     Device entry created:  PY32F003x4
+T3BD4 000:225.272       ChipInfo:
+T3BD4 000:225.279         Vendor:          Puya
+T3BD4 000:225.287         Name:            PY32F003x4
+T3BD4 000:225.294         WorkRAMAddr:     0x20000000
+T3BD4 000:225.302         WorkRAMSize:     0x00000800
+T3BD4 000:225.310         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:225.317       FlashBankInfo:
+T3BD4 000:225.324         Name:            MAIN_FLASH
+T3BD4 000:225.335         BaseAddr:        0x08000000
+T3BD4 000:225.378         AlwaysPresent:   1
+T3BD4 000:225.387         LoaderInfo:
+T3BD4 000:225.394           Name:            MAIN_FLASH
+T3BD4 000:225.402           MaxSize:         0x00004000
+T3BD4 000:225.409           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F003xx_16.FLM
+T3BD4 000:225.417           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:225.424       FlashBankInfo:
+T3BD4 000:225.432         Name:            OB_FLASH
+T3BD4 000:225.439         BaseAddr:        0x1FFF0E80
+T3BD4 000:225.480         AlwaysPresent:   1
+T3BD4 000:225.489         LoaderInfo:
+T3BD4 000:225.497           Name:            OB_FLASH
+T3BD4 000:225.504           MaxSize:         0x00000010
+T3BD4 000:225.512           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F003xx_OPT.FLM
+T3BD4 000:225.519           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:225.529     Device entry created:  PY32F003x6
+T3BD4 000:225.534       ChipInfo:
+T3BD4 000:225.542         Vendor:          Puya
+T3BD4 000:225.549         Name:            PY32F003x6
+T3BD4 000:225.557         WorkRAMAddr:     0x20000000
+T3BD4 000:225.564         WorkRAMSize:     0x00001000
+T3BD4 000:225.572         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:225.579       FlashBankInfo:
+T3BD4 000:225.587         Name:            MAIN_FLASH
+T3BD4 000:225.594         BaseAddr:        0x08000000
+T3BD4 000:225.636         AlwaysPresent:   1
+T3BD4 000:225.645         LoaderInfo:
+T3BD4 000:225.653           Name:            MAIN_FLASH
+T3BD4 000:225.660           MaxSize:         0x00008000
+T3BD4 000:225.668           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F003xx_32.FLM
+T3BD4 000:225.675           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:225.683       FlashBankInfo:
+T3BD4 000:225.690         Name:            OB_FLASH
+T3BD4 000:225.698         BaseAddr:        0x1FFF0E80
+T3BD4 000:225.738         AlwaysPresent:   1
+T3BD4 000:225.750         LoaderInfo:
+T3BD4 000:225.758           Name:            OB_FLASH
+T3BD4 000:225.766           MaxSize:         0x00000010
+T3BD4 000:225.773           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F003xx_OPT.FLM
+T3BD4 000:225.781           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:225.791     Device entry created:  PY32F003x7
+T3BD4 000:225.796       ChipInfo:
+T3BD4 000:225.804         Vendor:          Puya
+T3BD4 000:225.811         Name:            PY32F003x7
+T3BD4 000:225.819         WorkRAMAddr:     0x20000000
+T3BD4 000:225.826         WorkRAMSize:     0x00001000
+T3BD4 000:225.834         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:225.841       FlashBankInfo:
+T3BD4 000:225.849         Name:            MAIN_FLASH
+T3BD4 000:225.856         BaseAddr:        0x08000000
+T3BD4 000:225.899         AlwaysPresent:   1
+T3BD4 000:225.908         LoaderInfo:
+T3BD4 000:225.916           Name:            MAIN_FLASH
+T3BD4 000:225.923           MaxSize:         0x00008000
+T3BD4 000:225.931           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F003xx_32.FLM
+T3BD4 000:225.939           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:225.946       FlashBankInfo:
+T3BD4 000:225.954         Name:            OB_FLASH
+T3BD4 000:225.961         BaseAddr:        0x1FFF0E80
+T3BD4 000:226.001         AlwaysPresent:   1
+T3BD4 000:226.010         LoaderInfo:
+T3BD4 000:226.018           Name:            OB_FLASH
+T3BD4 000:226.025           MaxSize:         0x00000010
+T3BD4 000:226.033           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F003xx_OPT.FLM
+T3BD4 000:226.041           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:226.050     Device entry created:  PY32F003x8
+T3BD4 000:226.055       ChipInfo:
+T3BD4 000:226.063         Vendor:          Puya
+T3BD4 000:226.070         Name:            PY32F003x8
+T3BD4 000:226.081         WorkRAMAddr:     0x20000000
+T3BD4 000:226.089         WorkRAMSize:     0x00002000
+T3BD4 000:226.096         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:226.104       FlashBankInfo:
+T3BD4 000:226.111         Name:            MAIN_FLASH
+T3BD4 000:226.119         BaseAddr:        0x08000000
+T3BD4 000:226.160         AlwaysPresent:   1
+T3BD4 000:226.170         LoaderInfo:
+T3BD4 000:226.177           Name:            MAIN_FLASH
+T3BD4 000:226.185           MaxSize:         0x00010000
+T3BD4 000:226.192           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F003xx_64.FLM
+T3BD4 000:226.200           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:226.207       FlashBankInfo:
+T3BD4 000:226.215         Name:            OB_FLASH
+T3BD4 000:226.222         BaseAddr:        0x1FFF0E80
+T3BD4 000:226.263         AlwaysPresent:   1
+T3BD4 000:226.272         LoaderInfo:
+T3BD4 000:226.279           Name:            OB_FLASH
+T3BD4 000:226.286           MaxSize:         0x00000010
+T3BD4 000:226.294           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F003xx_OPT.FLM
+T3BD4 000:226.302           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:226.312     Device entry created:  PY32F005x6
+T3BD4 000:226.317       ChipInfo:
+T3BD4 000:226.324         Vendor:          Puya
+T3BD4 000:226.332         Name:            PY32F005x6
+T3BD4 000:226.339         WorkRAMAddr:     0x20000000
+T3BD4 000:226.347         WorkRAMSize:     0x00001000
+T3BD4 000:226.355         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:226.362       FlashBankInfo:
+T3BD4 000:226.369         Name:            MAIN_FLASH
+T3BD4 000:226.377         BaseAddr:        0x08000000
+T3BD4 000:226.425         AlwaysPresent:   1
+T3BD4 000:226.434         LoaderInfo:
+T3BD4 000:226.442           Name:            MAIN_FLASH
+T3BD4 000:226.449           MaxSize:         0x00008000
+T3BD4 000:226.457           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY108xx_32.FLM
+T3BD4 000:226.465           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:226.472       FlashBankInfo:
+T3BD4 000:226.479         Name:            OB_FLASH
+T3BD4 000:226.487         BaseAddr:        0x1FFF0080
+T3BD4 000:226.528         AlwaysPresent:   1
+T3BD4 000:226.537         LoaderInfo:
+T3BD4 000:226.544           Name:            OB_FLASH
+T3BD4 000:226.552           MaxSize:         0x00000010
+T3BD4 000:226.560           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY108xx_OB.FLM
+T3BD4 000:226.567           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:226.575       FlashBankInfo:
+T3BD4 000:226.582         Name:            OTP_FLASH
+T3BD4 000:226.590         BaseAddr:        0x1FFF0280
+T3BD4 000:226.630         AlwaysPresent:   1
+T3BD4 000:226.639         LoaderInfo:
+T3BD4 000:226.647           Name:            OTP_FLASH
+T3BD4 000:226.654           MaxSize:         0x00000080
+T3BD4 000:226.662           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY108xx_OTP.FLM
+T3BD4 000:226.670           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:226.680     Device entry created:  PY32F030x4
+T3BD4 000:226.685       ChipInfo:
+T3BD4 000:226.692         Vendor:          Puya
+T3BD4 000:226.700         Name:            PY32F030x4
+T3BD4 000:226.707         WorkRAMAddr:     0x20000000
+T3BD4 000:226.715         WorkRAMSize:     0x00000800
+T3BD4 000:226.723         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:226.730       FlashBankInfo:
+T3BD4 000:226.737         Name:            MAIN_FLASH
+T3BD4 000:226.748         BaseAddr:        0x08000000
+T3BD4 000:226.792         AlwaysPresent:   1
+T3BD4 000:226.802         LoaderInfo:
+T3BD4 000:226.809           Name:            MAIN_FLASH
+T3BD4 000:226.817           MaxSize:         0x00004000
+T3BD4 000:226.825           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F030xx_16.FLM
+T3BD4 000:226.944           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:226.952       FlashBankInfo:
+T3BD4 000:226.960         Name:            OB_FLASH
+T3BD4 000:226.967         BaseAddr:        0x1FFF0E80
+T3BD4 000:227.013         AlwaysPresent:   1
+T3BD4 000:227.022         LoaderInfo:
+T3BD4 000:227.030           Name:            OB_FLASH
+T3BD4 000:227.040           MaxSize:         0x00000010
+T3BD4 000:227.048           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F030xx_OPT.FLM
+T3BD4 000:227.057           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:227.068     Device entry created:  PY32F030x6
+T3BD4 000:227.074       ChipInfo:
+T3BD4 000:227.083         Vendor:          Puya
+T3BD4 000:227.090         Name:            PY32F030x6
+T3BD4 000:227.098         WorkRAMAddr:     0x20000000
+T3BD4 000:227.105         WorkRAMSize:     0x00001000
+T3BD4 000:227.113         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:227.120       FlashBankInfo:
+T3BD4 000:227.128         Name:            MAIN_FLASH
+T3BD4 000:227.135         BaseAddr:        0x08000000
+T3BD4 000:227.177         AlwaysPresent:   1
+T3BD4 000:227.186         LoaderInfo:
+T3BD4 000:227.194           Name:            MAIN_FLASH
+T3BD4 000:227.201           MaxSize:         0x00008000
+T3BD4 000:227.209           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F030xx_32.FLM
+T3BD4 000:227.217           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:227.224       FlashBankInfo:
+T3BD4 000:227.232         Name:            OB_FLASH
+T3BD4 000:227.239         BaseAddr:        0x1FFF0E80
+T3BD4 000:227.279         AlwaysPresent:   1
+T3BD4 000:227.288         LoaderInfo:
+T3BD4 000:227.295           Name:            OB_FLASH
+T3BD4 000:227.303           MaxSize:         0x00000010
+T3BD4 000:227.311           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F030xx_OPT.FLM
+T3BD4 000:227.318           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:227.327     Device entry created:  PY32F030x7
+T3BD4 000:227.332       ChipInfo:
+T3BD4 000:227.339         Vendor:          Puya
+T3BD4 000:227.347         Name:            PY32F030x7
+T3BD4 000:227.355         WorkRAMAddr:     0x20000000
+T3BD4 000:227.362         WorkRAMSize:     0x00001800
+T3BD4 000:227.370         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:227.377       FlashBankInfo:
+T3BD4 000:227.385         Name:            MAIN_FLASH
+T3BD4 000:227.392         BaseAddr:        0x08000000
+T3BD4 000:227.433         AlwaysPresent:   1
+T3BD4 000:227.442         LoaderInfo:
+T3BD4 000:227.450           Name:            MAIN_FLASH
+T3BD4 000:227.457           MaxSize:         0x0000C000
+T3BD4 000:227.465           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F030xx_48.FLM
+T3BD4 000:227.473           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:227.480       FlashBankInfo:
+T3BD4 000:227.487         Name:            OB_FLASH
+T3BD4 000:227.495         BaseAddr:        0x1FFF0E80
+T3BD4 000:227.534         AlwaysPresent:   1
+T3BD4 000:227.543         LoaderInfo:
+T3BD4 000:227.551           Name:            OB_FLASH
+T3BD4 000:227.558           MaxSize:         0x00000010
+T3BD4 000:227.566           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F030xx_OPT.FLM
+T3BD4 000:227.574           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:227.583     Device entry created:  PY32F030x8
+T3BD4 000:227.588       ChipInfo:
+T3BD4 000:227.596         Vendor:          Puya
+T3BD4 000:227.603         Name:            PY32F030x8
+T3BD4 000:227.611         WorkRAMAddr:     0x20000000
+T3BD4 000:227.618         WorkRAMSize:     0x00002000
+T3BD4 000:227.626         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:227.634       FlashBankInfo:
+T3BD4 000:227.641         Name:            MAIN_FLASH
+T3BD4 000:227.648         BaseAddr:        0x08000000
+T3BD4 000:227.689         AlwaysPresent:   1
+T3BD4 000:227.698         LoaderInfo:
+T3BD4 000:227.708           Name:            MAIN_FLASH
+T3BD4 000:227.716           MaxSize:         0x00010000
+T3BD4 000:227.724           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F030xx_64.FLM
+T3BD4 000:227.731           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:227.739       FlashBankInfo:
+T3BD4 000:227.749         Name:            OB_FLASH
+T3BD4 000:227.758         BaseAddr:        0x1FFF0E80
+T3BD4 000:227.801         AlwaysPresent:   1
+T3BD4 000:227.810         LoaderInfo:
+T3BD4 000:227.818           Name:            OB_FLASH
+T3BD4 000:227.825           MaxSize:         0x00000010
+T3BD4 000:227.833           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F030xx_OPT.FLM
+T3BD4 000:227.841           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:227.850     Device entry created:  PY32F021x8
+T3BD4 000:227.855       ChipInfo:
+T3BD4 000:227.863         Vendor:          Puya
+T3BD4 000:227.870         Name:            PY32F021x8
+T3BD4 000:227.878         WorkRAMAddr:     0x20000000
+T3BD4 000:227.885         WorkRAMSize:     0x00002000
+T3BD4 000:227.893         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:227.901       FlashBankInfo:
+T3BD4 000:227.908         Name:            MAIN_FLASH
+T3BD4 000:227.915         BaseAddr:        0x08000000
+T3BD4 000:227.956         AlwaysPresent:   1
+T3BD4 000:227.966         LoaderInfo:
+T3BD4 000:227.975           Name:            MAIN_FLASH
+T3BD4 000:227.983           MaxSize:         0x00010000
+T3BD4 000:227.991           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F021xx_64.FLM
+T3BD4 000:227.999           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:228.006       FlashBankInfo:
+T3BD4 000:228.014         Name:            OB_FLASH
+T3BD4 000:228.021         BaseAddr:        0x1FFF0E80
+T3BD4 000:228.062         AlwaysPresent:   1
+T3BD4 000:228.071         LoaderInfo:
+T3BD4 000:228.079           Name:            OB_FLASH
+T3BD4 000:228.086           MaxSize:         0x00000010
+T3BD4 000:228.094           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F021xx_OPT.FLM
+T3BD4 000:228.102           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:228.109       FlashBankInfo:
+T3BD4 000:228.116         Name:            OTP_FLASH
+T3BD4 000:228.124         BaseAddr:        0x1FFF0D00
+T3BD4 000:228.165         AlwaysPresent:   1
+T3BD4 000:228.174         LoaderInfo:
+T3BD4 000:228.181           Name:            OTP_FLASH
+T3BD4 000:228.189           MaxSize:         0x00000080
+T3BD4 000:228.197           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F021xx_OTP.FLM
+T3BD4 000:228.204           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:228.239     Device entry created:  PY32F031x4
+T3BD4 000:228.245       ChipInfo:
+T3BD4 000:228.253         Vendor:          Puya
+T3BD4 000:228.260         Name:            PY32F031x4
+T3BD4 000:228.268         WorkRAMAddr:     0x20000000
+T3BD4 000:228.275         WorkRAMSize:     0x00000800
+T3BD4 000:228.283         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:228.291       FlashBankInfo:
+T3BD4 000:228.298         Name:            MAIN_FLASH
+T3BD4 000:228.305         BaseAddr:        0x08000000
+T3BD4 000:228.346         AlwaysPresent:   1
+T3BD4 000:228.355         LoaderInfo:
+T3BD4 000:228.363           Name:            MAIN_FLASH
+T3BD4 000:228.370           MaxSize:         0x00004000
+T3BD4 000:228.378           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F031xx_16.FLM
+T3BD4 000:228.386           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:228.393       FlashBankInfo:
+T3BD4 000:228.401         Name:            OB_FLASH
+T3BD4 000:228.417         BaseAddr:        0x1FFF0E80
+T3BD4 000:228.461         AlwaysPresent:   1
+T3BD4 000:228.470         LoaderInfo:
+T3BD4 000:228.477           Name:            OB_FLASH
+T3BD4 000:228.485           MaxSize:         0x00000010
+T3BD4 000:228.495           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F031xx_OPT.FLM
+T3BD4 000:228.503           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:228.511       FlashBankInfo:
+T3BD4 000:228.518         Name:            OTP_FLASH
+T3BD4 000:228.526         BaseAddr:        0x1FFF0D00
+T3BD4 000:228.567         AlwaysPresent:   1
+T3BD4 000:228.576         LoaderInfo:
+T3BD4 000:228.584           Name:            OTP_FLASH
+T3BD4 000:228.591           MaxSize:         0x00000080
+T3BD4 000:228.599           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F031xx_OTP.FLM
+T3BD4 000:228.607           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:228.616     Device entry created:  PY32F031x6
+T3BD4 000:228.622       ChipInfo:
+T3BD4 000:228.629         Vendor:          Puya
+T3BD4 000:228.636         Name:            PY32F031x6
+T3BD4 000:228.644         WorkRAMAddr:     0x20000000
+T3BD4 000:228.652         WorkRAMSize:     0x00001000
+T3BD4 000:228.659         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:228.667       FlashBankInfo:
+T3BD4 000:228.674         Name:            MAIN_FLASH
+T3BD4 000:228.682         BaseAddr:        0x08000000
+T3BD4 000:228.722         AlwaysPresent:   1
+T3BD4 000:228.731         LoaderInfo:
+T3BD4 000:228.738           Name:            MAIN_FLASH
+T3BD4 000:228.749           MaxSize:         0x00008000
+T3BD4 000:228.758           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F031xx_32.FLM
+T3BD4 000:228.765           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:228.773       FlashBankInfo:
+T3BD4 000:228.780         Name:            OB_FLASH
+T3BD4 000:228.788         BaseAddr:        0x1FFF0E80
+T3BD4 000:228.831         AlwaysPresent:   1
+T3BD4 000:228.840         LoaderInfo:
+T3BD4 000:228.847           Name:            OB_FLASH
+T3BD4 000:228.855           MaxSize:         0x00000010
+T3BD4 000:228.862           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F031xx_OPT.FLM
+T3BD4 000:228.870           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:228.877       FlashBankInfo:
+T3BD4 000:228.885         Name:            OTP_FLASH
+T3BD4 000:228.892         BaseAddr:        0x1FFF0D00
+T3BD4 000:228.932         AlwaysPresent:   1
+T3BD4 000:228.941         LoaderInfo:
+T3BD4 000:228.949           Name:            OTP_FLASH
+T3BD4 000:228.956           MaxSize:         0x00000080
+T3BD4 000:228.964           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F031xx_OTP.FLM
+T3BD4 000:228.971           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:228.981     Device entry created:  PY32F031x7
+T3BD4 000:228.986       ChipInfo:
+T3BD4 000:228.994         Vendor:          Puya
+T3BD4 000:229.001         Name:            PY32F031x7
+T3BD4 000:229.009         WorkRAMAddr:     0x20000000
+T3BD4 000:229.016         WorkRAMSize:     0x00001800
+T3BD4 000:229.024         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:229.031       FlashBankInfo:
+T3BD4 000:229.038         Name:            MAIN_FLASH
+T3BD4 000:229.046         BaseAddr:        0x08000000
+T3BD4 000:229.087         AlwaysPresent:   1
+T3BD4 000:229.096         LoaderInfo:
+T3BD4 000:229.103           Name:            MAIN_FLASH
+T3BD4 000:229.111           MaxSize:         0x0000C000
+T3BD4 000:229.119           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F031xx_48.FLM
+T3BD4 000:229.126           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:229.134       FlashBankInfo:
+T3BD4 000:229.141         Name:            OB_FLASH
+T3BD4 000:229.149         BaseAddr:        0x1FFF0E80
+T3BD4 000:229.188         AlwaysPresent:   1
+T3BD4 000:229.197         LoaderInfo:
+T3BD4 000:229.204           Name:            OB_FLASH
+T3BD4 000:229.212           MaxSize:         0x00000010
+T3BD4 000:229.220           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F031xx_OPT.FLM
+T3BD4 000:229.230           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:229.238       FlashBankInfo:
+T3BD4 000:229.245         Name:            OTP_FLASH
+T3BD4 000:229.253         BaseAddr:        0x1FFF0D00
+T3BD4 000:229.293         AlwaysPresent:   1
+T3BD4 000:229.302         LoaderInfo:
+T3BD4 000:229.310           Name:            OTP_FLASH
+T3BD4 000:229.317           MaxSize:         0x00000080
+T3BD4 000:229.325           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F031xx_OTP.FLM
+T3BD4 000:229.333           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:229.342     Device entry created:  PY32F031x8
+T3BD4 000:229.347       ChipInfo:
+T3BD4 000:229.355         Vendor:          Puya
+T3BD4 000:229.362         Name:            PY32F031x8
+T3BD4 000:229.370         WorkRAMAddr:     0x20000000
+T3BD4 000:229.377         WorkRAMSize:     0x00002000
+T3BD4 000:229.385         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:229.392       FlashBankInfo:
+T3BD4 000:229.400         Name:            MAIN_FLASH
+T3BD4 000:229.407         BaseAddr:        0x08000000
+T3BD4 000:229.448         AlwaysPresent:   1
+T3BD4 000:229.457         LoaderInfo:
+T3BD4 000:229.464           Name:            MAIN_FLASH
+T3BD4 000:229.472           MaxSize:         0x00010000
+T3BD4 000:229.480           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F031xx_64.FLM
+T3BD4 000:229.487           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:229.495       FlashBankInfo:
+T3BD4 000:229.502         Name:            OB_FLASH
+T3BD4 000:229.510         BaseAddr:        0x1FFF0E80
+T3BD4 000:229.549         AlwaysPresent:   1
+T3BD4 000:229.558         LoaderInfo:
+T3BD4 000:229.565           Name:            OB_FLASH
+T3BD4 000:229.573           MaxSize:         0x00000010
+T3BD4 000:229.580           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F031xx_OPT.FLM
+T3BD4 000:229.588           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:229.595       FlashBankInfo:
+T3BD4 000:229.603         Name:            OTP_FLASH
+T3BD4 000:229.610         BaseAddr:        0x1FFF0D00
+T3BD4 000:229.650         AlwaysPresent:   1
+T3BD4 000:229.659         LoaderInfo:
+T3BD4 000:229.666           Name:            OTP_FLASH
+T3BD4 000:229.674           MaxSize:         0x00000080
+T3BD4 000:229.682           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F031xx_OTP.FLM
+T3BD4 000:229.689           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:229.699     Device entry created:  PY32F032x8
+T3BD4 000:229.704       ChipInfo:
+T3BD4 000:229.712         Vendor:          Puya
+T3BD4 000:229.719         Name:            PY32F032x8
+T3BD4 000:229.727         WorkRAMAddr:     0x20000000
+T3BD4 000:229.734         WorkRAMSize:     0x00002000
+T3BD4 000:229.743         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:229.754       FlashBankInfo:
+T3BD4 000:229.762         Name:            MAIN_FLASH
+T3BD4 000:229.769         BaseAddr:        0x08000000
+T3BD4 000:229.813         AlwaysPresent:   1
+T3BD4 000:229.822         LoaderInfo:
+T3BD4 000:229.830           Name:            MAIN_FLASH
+T3BD4 000:229.837           MaxSize:         0x00010000
+T3BD4 000:229.845           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F032xx_64.FLM
+T3BD4 000:229.853           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:229.860       FlashBankInfo:
+T3BD4 000:229.868         Name:            OB_FLASH
+T3BD4 000:229.875         BaseAddr:        0x1FFF0F80
+T3BD4 000:229.916         AlwaysPresent:   1
+T3BD4 000:229.925         LoaderInfo:
+T3BD4 000:229.932           Name:            OB_FLASH
+T3BD4 000:229.940           MaxSize:         0x00000020
+T3BD4 000:229.948           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F032xx_OPT.FLM
+T3BD4 000:229.955           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:229.968     Device entry created:  PY32F040x6
+T3BD4 000:229.973       ChipInfo:
+T3BD4 000:229.981         Vendor:          Puya
+T3BD4 000:229.988         Name:            PY32F040x6
+T3BD4 000:229.996         WorkRAMAddr:     0x20000000
+T3BD4 000:230.003         WorkRAMSize:     0x00001000
+T3BD4 000:230.011         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:230.018       FlashBankInfo:
+T3BD4 000:230.026         Name:            MAIN_FLASH
+T3BD4 000:230.033         BaseAddr:        0x08000000
+T3BD4 000:230.075         AlwaysPresent:   1
+T3BD4 000:230.085         LoaderInfo:
+T3BD4 000:230.092           Name:            MAIN_FLASH
+T3BD4 000:230.101           MaxSize:         0x00008000
+T3BD4 000:230.110           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F040xx_32.FLM
+T3BD4 000:230.119           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:230.127       FlashBankInfo:
+T3BD4 000:230.135         Name:            OB_FLASH
+T3BD4 000:230.142         BaseAddr:        0x1FFF3100
+T3BD4 000:230.182         AlwaysPresent:   1
+T3BD4 000:230.192         LoaderInfo:
+T3BD4 000:230.199           Name:            OB_FLASH
+T3BD4 000:230.206           MaxSize:         0x00000020
+T3BD4 000:230.214           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F040xx_OPT.FLM
+T3BD4 000:230.222           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:230.231     Device entry created:  PY32F040x8
+T3BD4 000:230.236       ChipInfo:
+T3BD4 000:230.244         Vendor:          Puya
+T3BD4 000:230.251         Name:            PY32F040x8
+T3BD4 000:230.259         WorkRAMAddr:     0x20000000
+T3BD4 000:230.266         WorkRAMSize:     0x00002000
+T3BD4 000:230.274         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:230.281       FlashBankInfo:
+T3BD4 000:230.289         Name:            MAIN_FLASH
+T3BD4 000:230.296         BaseAddr:        0x08000000
+T3BD4 000:230.337         AlwaysPresent:   1
+T3BD4 000:230.346         LoaderInfo:
+T3BD4 000:230.353           Name:            MAIN_FLASH
+T3BD4 000:230.361           MaxSize:         0x00010000
+T3BD4 000:230.369           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F040xx_64.FLM
+T3BD4 000:230.376           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:230.384       FlashBankInfo:
+T3BD4 000:230.391         Name:            OB_FLASH
+T3BD4 000:230.399         BaseAddr:        0x1FFF3100
+T3BD4 000:230.445         AlwaysPresent:   1
+T3BD4 000:230.454         LoaderInfo:
+T3BD4 000:230.462           Name:            OB_FLASH
+T3BD4 000:230.469           MaxSize:         0x00000020
+T3BD4 000:230.477           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F040xx_OPT.FLM
+T3BD4 000:230.485           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:230.494     Device entry created:  PY32F040x9
+T3BD4 000:230.500       ChipInfo:
+T3BD4 000:230.507         Vendor:          Puya
+T3BD4 000:230.514         Name:            PY32F040x9
+T3BD4 000:230.522         WorkRAMAddr:     0x20000000
+T3BD4 000:230.529         WorkRAMSize:     0x00003000
+T3BD4 000:230.537         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:230.544       FlashBankInfo:
+T3BD4 000:230.552         Name:            MAIN_FLASH
+T3BD4 000:230.559         BaseAddr:        0x08000000
+T3BD4 000:230.600         AlwaysPresent:   1
+T3BD4 000:230.609         LoaderInfo:
+T3BD4 000:230.616           Name:            MAIN_FLASH
+T3BD4 000:230.624           MaxSize:         0x00018000
+T3BD4 000:230.632           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F040xx_96.FLM
+T3BD4 000:230.639           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:230.647       FlashBankInfo:
+T3BD4 000:230.654         Name:            OB_FLASH
+T3BD4 000:230.662         BaseAddr:        0x1FFF3100
+T3BD4 000:230.702         AlwaysPresent:   1
+T3BD4 000:230.711         LoaderInfo:
+T3BD4 000:230.719           Name:            OB_FLASH
+T3BD4 000:230.729           MaxSize:         0x00000020
+T3BD4 000:230.737           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F040xx_OPT.FLM
+T3BD4 000:230.747           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:230.758     Device entry created:  PY32F040xB
+T3BD4 000:230.763       ChipInfo:
+T3BD4 000:230.770         Vendor:          Puya
+T3BD4 000:230.778         Name:            PY32F040xB
+T3BD4 000:230.785         WorkRAMAddr:     0x20000000
+T3BD4 000:230.793         WorkRAMSize:     0x00004000
+T3BD4 000:230.800         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:230.808       FlashBankInfo:
+T3BD4 000:230.815         Name:            MAIN_FLASH
+T3BD4 000:230.823         BaseAddr:        0x08000000
+T3BD4 000:230.868         AlwaysPresent:   1
+T3BD4 000:230.877         LoaderInfo:
+T3BD4 000:230.884           Name:            MAIN_FLASH
+T3BD4 000:230.892           MaxSize:         0x00020000
+T3BD4 000:230.900           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F040xx_128.FLM
+T3BD4 000:230.907           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:230.915       FlashBankInfo:
+T3BD4 000:230.922         Name:            OB_FLASH
+T3BD4 000:230.929         BaseAddr:        0x1FFF3100
+T3BD4 000:230.969         AlwaysPresent:   1
+T3BD4 000:230.978         LoaderInfo:
+T3BD4 000:230.986           Name:            OB_FLASH
+T3BD4 000:230.993           MaxSize:         0x00000020
+T3BD4 000:231.001           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F040xx_OPT.FLM
+T3BD4 000:231.008           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:231.018     Device entry created:  PY32F071x6
+T3BD4 000:231.023       ChipInfo:
+T3BD4 000:231.030         Vendor:          Puya
+T3BD4 000:231.038         Name:            PY32F071x6
+T3BD4 000:231.045         WorkRAMAddr:     0x20000000
+T3BD4 000:231.053         WorkRAMSize:     0x00001000
+T3BD4 000:231.060         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:231.068       FlashBankInfo:
+T3BD4 000:231.075         Name:            MAIN_FLASH
+T3BD4 000:231.083         BaseAddr:        0x08000000
+T3BD4 000:231.123         AlwaysPresent:   1
+T3BD4 000:231.132         LoaderInfo:
+T3BD4 000:231.140           Name:            MAIN_FLASH
+T3BD4 000:231.147           MaxSize:         0x00008000
+T3BD4 000:231.155           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F072xx_32.FLM
+T3BD4 000:231.162           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:231.170       FlashBankInfo:
+T3BD4 000:231.177         Name:            OB_FLASH
+T3BD4 000:231.185         BaseAddr:        0x1FFF3100
+T3BD4 000:231.225         AlwaysPresent:   1
+T3BD4 000:231.234         LoaderInfo:
+T3BD4 000:231.242           Name:            OB_FLASH
+T3BD4 000:231.249           MaxSize:         0x00000020
+T3BD4 000:231.257           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F072xx_OPT.FLM
+T3BD4 000:231.264           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:231.274     Device entry created:  PY32F071x8
+T3BD4 000:231.279       ChipInfo:
+T3BD4 000:231.287         Vendor:          Puya
+T3BD4 000:231.294         Name:            PY32F071x8
+T3BD4 000:231.302         WorkRAMAddr:     0x20000000
+T3BD4 000:231.309         WorkRAMSize:     0x00002000
+T3BD4 000:231.317         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:231.324       FlashBankInfo:
+T3BD4 000:231.332         Name:            MAIN_FLASH
+T3BD4 000:231.339         BaseAddr:        0x08000000
+T3BD4 000:231.380         AlwaysPresent:   1
+T3BD4 000:231.389         LoaderInfo:
+T3BD4 000:231.396           Name:            MAIN_FLASH
+T3BD4 000:231.404           MaxSize:         0x00010000
+T3BD4 000:231.412           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F072xx_64.FLM
+T3BD4 000:231.419           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:231.427       FlashBankInfo:
+T3BD4 000:231.437         Name:            OB_FLASH
+T3BD4 000:231.445         BaseAddr:        0x1FFF3100
+T3BD4 000:231.485         AlwaysPresent:   1
+T3BD4 000:231.494         LoaderInfo:
+T3BD4 000:231.501           Name:            OB_FLASH
+T3BD4 000:231.509           MaxSize:         0x00000020
+T3BD4 000:231.517           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F072xx_OPT.FLM
+T3BD4 000:231.524           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:231.533     Device entry created:  PY32F071x9
+T3BD4 000:231.539       ChipInfo:
+T3BD4 000:231.546         Vendor:          Puya
+T3BD4 000:231.553         Name:            PY32F071x9
+T3BD4 000:231.561         WorkRAMAddr:     0x20000000
+T3BD4 000:231.568         WorkRAMSize:     0x00003000
+T3BD4 000:231.576         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:231.583       FlashBankInfo:
+T3BD4 000:231.591         Name:            MAIN_FLASH
+T3BD4 000:231.598         BaseAddr:        0x08000000
+T3BD4 000:231.639         AlwaysPresent:   1
+T3BD4 000:231.648         LoaderInfo:
+T3BD4 000:231.655           Name:            MAIN_FLASH
+T3BD4 000:231.663           MaxSize:         0x00018000
+T3BD4 000:231.670           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F072xx_96.FLM
+T3BD4 000:231.678           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:231.685       FlashBankInfo:
+T3BD4 000:231.693         Name:            OB_FLASH
+T3BD4 000:231.700         BaseAddr:        0x1FFF3100
+T3BD4 000:231.741         AlwaysPresent:   1
+T3BD4 000:231.753         LoaderInfo:
+T3BD4 000:231.760           Name:            OB_FLASH
+T3BD4 000:231.768           MaxSize:         0x00000020
+T3BD4 000:231.776           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F072xx_OPT.FLM
+T3BD4 000:231.783           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:231.793     Device entry created:  PY32F071xB
+T3BD4 000:231.798       ChipInfo:
+T3BD4 000:231.805         Vendor:          Puya
+T3BD4 000:231.813         Name:            PY32F071xB
+T3BD4 000:231.820         WorkRAMAddr:     0x20000000
+T3BD4 000:231.828         WorkRAMSize:     0x00004000
+T3BD4 000:231.836         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:231.843       FlashBankInfo:
+T3BD4 000:231.850         Name:            MAIN_FLASH
+T3BD4 000:231.858         BaseAddr:        0x08000000
+T3BD4 000:231.901         AlwaysPresent:   1
+T3BD4 000:231.910         LoaderInfo:
+T3BD4 000:231.918           Name:            MAIN_FLASH
+T3BD4 000:231.925           MaxSize:         0x00020000
+T3BD4 000:231.933           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F072xx_128.FLM
+T3BD4 000:231.941           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:231.948       FlashBankInfo:
+T3BD4 000:231.956         Name:            OB_FLASH
+T3BD4 000:231.963         BaseAddr:        0x1FFF3100
+T3BD4 000:232.007         AlwaysPresent:   1
+T3BD4 000:232.016         LoaderInfo:
+T3BD4 000:232.023           Name:            OB_FLASH
+T3BD4 000:232.031           MaxSize:         0x00000020
+T3BD4 000:232.039           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F072xx_OPT.FLM
+T3BD4 000:232.046           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:232.056     Device entry created:  PY32F072x6
+T3BD4 000:232.061       ChipInfo:
+T3BD4 000:232.068         Vendor:          Puya
+T3BD4 000:232.076         Name:            PY32F072x6
+T3BD4 000:232.083         WorkRAMAddr:     0x20000000
+T3BD4 000:232.091         WorkRAMSize:     0x00001000
+T3BD4 000:232.100         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:232.108       FlashBankInfo:
+T3BD4 000:232.117         Name:            MAIN_FLASH
+T3BD4 000:232.126         BaseAddr:        0x08000000
+T3BD4 000:232.166         AlwaysPresent:   1
+T3BD4 000:232.175         LoaderInfo:
+T3BD4 000:232.183           Name:            MAIN_FLASH
+T3BD4 000:232.190           MaxSize:         0x00008000
+T3BD4 000:232.201           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F072xx_32.FLM
+T3BD4 000:232.209           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:232.216       FlashBankInfo:
+T3BD4 000:232.224         Name:            OB_FLASH
+T3BD4 000:232.231         BaseAddr:        0x1FFF3100
+T3BD4 000:232.271         AlwaysPresent:   1
+T3BD4 000:232.281         LoaderInfo:
+T3BD4 000:232.288           Name:            OB_FLASH
+T3BD4 000:232.295           MaxSize:         0x00000020
+T3BD4 000:232.303           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F072xx_OPT.FLM
+T3BD4 000:232.311           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:232.320     Device entry created:  PY32F072x8
+T3BD4 000:232.326       ChipInfo:
+T3BD4 000:232.333         Vendor:          Puya
+T3BD4 000:232.341         Name:            PY32F072x8
+T3BD4 000:232.348         WorkRAMAddr:     0x20000000
+T3BD4 000:232.356         WorkRAMSize:     0x00002000
+T3BD4 000:232.363         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:232.371       FlashBankInfo:
+T3BD4 000:232.378         Name:            MAIN_FLASH
+T3BD4 000:232.386         BaseAddr:        0x08000000
+T3BD4 000:232.433         AlwaysPresent:   1
+T3BD4 000:232.442         LoaderInfo:
+T3BD4 000:232.449           Name:            MAIN_FLASH
+T3BD4 000:232.457           MaxSize:         0x00010000
+T3BD4 000:232.465           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F072xx_64.FLM
+T3BD4 000:232.472           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:232.480       FlashBankInfo:
+T3BD4 000:232.487         Name:            OB_FLASH
+T3BD4 000:232.495         BaseAddr:        0x1FFF3100
+T3BD4 000:232.535         AlwaysPresent:   1
+T3BD4 000:232.544         LoaderInfo:
+T3BD4 000:232.551           Name:            OB_FLASH
+T3BD4 000:232.559           MaxSize:         0x00000020
+T3BD4 000:232.566           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F072xx_OPT.FLM
+T3BD4 000:232.574           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:232.583     Device entry created:  PY32F072x9
+T3BD4 000:232.589       ChipInfo:
+T3BD4 000:232.596         Vendor:          Puya
+T3BD4 000:232.603         Name:            PY32F072x9
+T3BD4 000:232.611         WorkRAMAddr:     0x20000000
+T3BD4 000:232.619         WorkRAMSize:     0x00003000
+T3BD4 000:232.626         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:232.634       FlashBankInfo:
+T3BD4 000:232.641         Name:            MAIN_FLASH
+T3BD4 000:232.649         BaseAddr:        0x08000000
+T3BD4 000:232.688         AlwaysPresent:   1
+T3BD4 000:232.698         LoaderInfo:
+T3BD4 000:232.705           Name:            MAIN_FLASH
+T3BD4 000:232.713           MaxSize:         0x00018000
+T3BD4 000:232.720           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F072xx_96.FLM
+T3BD4 000:232.728           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:232.735       FlashBankInfo:
+T3BD4 000:232.745         Name:            OB_FLASH
+T3BD4 000:232.754         BaseAddr:        0x1FFF3100
+T3BD4 000:232.797         AlwaysPresent:   1
+T3BD4 000:232.806         LoaderInfo:
+T3BD4 000:232.813           Name:            OB_FLASH
+T3BD4 000:232.821           MaxSize:         0x00000020
+T3BD4 000:232.829           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F072xx_OPT.FLM
+T3BD4 000:232.836           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:232.846     Device entry created:  PY32F072xB
+T3BD4 000:232.851       ChipInfo:
+T3BD4 000:232.858         Vendor:          Puya
+T3BD4 000:232.866         Name:            PY32F072xB
+T3BD4 000:232.873         WorkRAMAddr:     0x20000000
+T3BD4 000:232.881         WorkRAMSize:     0x00004000
+T3BD4 000:232.889         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:232.896       FlashBankInfo:
+T3BD4 000:232.903         Name:            MAIN_FLASH
+T3BD4 000:232.933         BaseAddr:        0x08000000
+T3BD4 000:232.977         AlwaysPresent:   1
+T3BD4 000:232.986         LoaderInfo:
+T3BD4 000:232.994           Name:            MAIN_FLASH
+T3BD4 000:233.001           MaxSize:         0x00020000
+T3BD4 000:233.009           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F072xx_128.FLM
+T3BD4 000:233.017           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:233.024       FlashBankInfo:
+T3BD4 000:233.032         Name:            OB_FLASH
+T3BD4 000:233.039         BaseAddr:        0x1FFF3100
+T3BD4 000:233.079         AlwaysPresent:   1
+T3BD4 000:233.088         LoaderInfo:
+T3BD4 000:233.095           Name:            OB_FLASH
+T3BD4 000:233.102           MaxSize:         0x00000020
+T3BD4 000:233.110           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F072xx_OPT.FLM
+T3BD4 000:233.118           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:233.127     Device entry created:  PY32F001x4
+T3BD4 000:233.133       ChipInfo:
+T3BD4 000:233.140         Vendor:          Puya
+T3BD4 000:233.147         Name:            PY32F001x4
+T3BD4 000:233.155         WorkRAMAddr:     0x20000000
+T3BD4 000:233.162         WorkRAMSize:     0x00000C00
+T3BD4 000:233.170         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:233.177       FlashBankInfo:
+T3BD4 000:233.185         Name:            MAIN_FLASH
+T3BD4 000:233.192         BaseAddr:        0x08000000
+T3BD4 000:233.234         AlwaysPresent:   1
+T3BD4 000:233.243         LoaderInfo:
+T3BD4 000:233.250           Name:            MAIN_FLASH
+T3BD4 000:233.258           MaxSize:         0x00004000
+T3BD4 000:233.266           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F001xx_16.FLM
+T3BD4 000:233.273           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:233.280       FlashBankInfo:
+T3BD4 000:233.288         Name:            OB_FLASH
+T3BD4 000:233.295         BaseAddr:        0x1FFF0080
+T3BD4 000:233.335         AlwaysPresent:   1
+T3BD4 000:233.344         LoaderInfo:
+T3BD4 000:233.352           Name:            OB_FLASH
+T3BD4 000:233.359           MaxSize:         0x00000010
+T3BD4 000:233.367           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F001xx_OPT.FLM
+T3BD4 000:233.375           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:233.382       FlashBankInfo:
+T3BD4 000:233.389         Name:            OTP_FLASH
+T3BD4 000:233.397         BaseAddr:        0x1FFF0280
+T3BD4 000:233.437         AlwaysPresent:   1
+T3BD4 000:233.446         LoaderInfo:
+T3BD4 000:233.453           Name:            OTP_FLASH
+T3BD4 000:233.461           MaxSize:         0x00000080
+T3BD4 000:233.468           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F001xx_OTP.FLM
+T3BD4 000:233.476           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:233.506     Device entry created:  PY32F002Bx5
+T3BD4 000:233.512       ChipInfo:
+T3BD4 000:233.519         Vendor:          Puya
+T3BD4 000:233.527         Name:            PY32F002Bx5
+T3BD4 000:233.534         WorkRAMAddr:     0x20000000
+T3BD4 000:233.542         WorkRAMSize:     0x00000C00
+T3BD4 000:233.549         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:233.557       FlashBankInfo:
+T3BD4 000:233.564         Name:            MAIN_FLASH
+T3BD4 000:233.572         BaseAddr:        0x08000000
+T3BD4 000:233.613         AlwaysPresent:   1
+T3BD4 000:233.622         LoaderInfo:
+T3BD4 000:233.629           Name:            MAIN_FLASH
+T3BD4 000:233.637           MaxSize:         0x00006000
+T3BD4 000:233.645           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F002Bxx_24.FLM
+T3BD4 000:233.652           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:233.660       FlashBankInfo:
+T3BD4 000:233.667         Name:            OB_FLASH
+T3BD4 000:233.674         BaseAddr:        0x1FFF0080
+T3BD4 000:233.715         AlwaysPresent:   1
+T3BD4 000:233.752         LoaderInfo:
+T3BD4 000:233.762           Name:            OB_FLASH
+T3BD4 000:233.771           MaxSize:         0x00000010
+T3BD4 000:233.810           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F002Bxx_OPT.FLM
+T3BD4 000:233.818           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:233.826       FlashBankInfo:
+T3BD4 000:233.833         Name:            OTP_FLASH
+T3BD4 000:233.841         BaseAddr:        0x1FFF0280
+T3BD4 000:233.889         AlwaysPresent:   1
+T3BD4 000:233.898         LoaderInfo:
+T3BD4 000:233.906           Name:            OTP_FLASH
+T3BD4 000:233.913           MaxSize:         0x00000080
+T3BD4 000:233.921           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F002Bxx_OTP.FLM
+T3BD4 000:233.929           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:233.939     Device entry created:  PY32F002Xx2
+T3BD4 000:233.944       ChipInfo:
+T3BD4 000:233.951         Vendor:          Puya
+T3BD4 000:233.959         Name:            PY32F002Xx2
+T3BD4 000:233.966         WorkRAMAddr:     0x20000000
+T3BD4 000:233.974         WorkRAMSize:     0x00000C00
+T3BD4 000:233.982         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:233.989       FlashBankInfo:
+T3BD4 000:233.997         Name:            MAIN_FLASH
+T3BD4 000:234.004         BaseAddr:        0x08000000
+T3BD4 000:234.046         AlwaysPresent:   1
+T3BD4 000:234.055         LoaderInfo:
+T3BD4 000:234.062           Name:            MAIN_FLASH
+T3BD4 000:234.070           MaxSize:         0x00006000
+T3BD4 000:234.078           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F002Xxx_24.FLM
+T3BD4 000:234.085           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:234.092       FlashBankInfo:
+T3BD4 000:234.100         Name:            OB_FLASH
+T3BD4 000:234.107         BaseAddr:        0x1FFF0080
+T3BD4 000:234.148         AlwaysPresent:   1
+T3BD4 000:234.157         LoaderInfo:
+T3BD4 000:234.164           Name:            OB_FLASH
+T3BD4 000:234.172           MaxSize:         0x00000010
+T3BD4 000:234.180           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F002Xxx_OPT.FLM
+T3BD4 000:234.187           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:234.195       FlashBankInfo:
+T3BD4 000:234.202         Name:            OTP_FLASH
+T3BD4 000:234.210         BaseAddr:        0x1FFF0280
+T3BD4 000:234.250         AlwaysPresent:   1
+T3BD4 000:234.259         LoaderInfo:
+T3BD4 000:234.266           Name:            OTP_FLASH
+T3BD4 000:234.274           MaxSize:         0x00000080
+T3BD4 000:234.281           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F002Xxx_OTP.FLM
+T3BD4 000:234.289           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:234.298     Device entry created:  PY32F002Xx4
+T3BD4 000:234.303       ChipInfo:
+T3BD4 000:234.311         Vendor:          Puya
+T3BD4 000:234.318         Name:            PY32F002Xx4
+T3BD4 000:234.326         WorkRAMAddr:     0x20000000
+T3BD4 000:234.334         WorkRAMSize:     0x00000C00
+T3BD4 000:234.341         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:234.349       FlashBankInfo:
+T3BD4 000:234.356         Name:            MAIN_FLASH
+T3BD4 000:234.363         BaseAddr:        0x08000000
+T3BD4 000:234.404         AlwaysPresent:   1
+T3BD4 000:234.413         LoaderInfo:
+T3BD4 000:234.426           Name:            MAIN_FLASH
+T3BD4 000:234.433           MaxSize:         0x00006000
+T3BD4 000:234.441           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F002Xxx_24.FLM
+T3BD4 000:234.449           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:234.458       FlashBankInfo:
+T3BD4 000:234.468         Name:            OB_FLASH
+T3BD4 000:234.481         BaseAddr:        0x1FFF0080
+T3BD4 000:234.542         AlwaysPresent:   1
+T3BD4 000:234.555         LoaderInfo:
+T3BD4 000:234.565           Name:            OB_FLASH
+T3BD4 000:234.579           MaxSize:         0x00000010
+T3BD4 000:234.590           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F002Xxx_OPT.FLM
+T3BD4 000:234.598           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:234.606       FlashBankInfo:
+T3BD4 000:234.613         Name:            OTP_FLASH
+T3BD4 000:234.621         BaseAddr:        0x1FFF0280
+T3BD4 000:234.667         AlwaysPresent:   1
+T3BD4 000:234.676         LoaderInfo:
+T3BD4 000:234.684           Name:            OTP_FLASH
+T3BD4 000:234.691           MaxSize:         0x00000080
+T3BD4 000:234.702           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F002Xxx_OTP.FLM
+T3BD4 000:234.713           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:234.726     Device entry created:  PY32F002Xx5
+T3BD4 000:234.733       ChipInfo:
+T3BD4 000:234.743         Vendor:          Puya
+T3BD4 000:234.756         Name:            PY32F002Xx5
+T3BD4 000:234.766         WorkRAMAddr:     0x20000000
+T3BD4 000:234.776         WorkRAMSize:     0x00000C00
+T3BD4 000:234.788         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:234.798       FlashBankInfo:
+T3BD4 000:234.808         Name:            MAIN_FLASH
+T3BD4 000:234.817         BaseAddr:        0x08000000
+T3BD4 000:234.866         AlwaysPresent:   1
+T3BD4 000:234.875         LoaderInfo:
+T3BD4 000:234.883           Name:            MAIN_FLASH
+T3BD4 000:234.890           MaxSize:         0x00006000
+T3BD4 000:234.898           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F002Xxx_24.FLM
+T3BD4 000:234.906           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:234.913       FlashBankInfo:
+T3BD4 000:234.920         Name:            OB_FLASH
+T3BD4 000:234.928         BaseAddr:        0x1FFF0080
+T3BD4 000:234.968         AlwaysPresent:   1
+T3BD4 000:234.977         LoaderInfo:
+T3BD4 000:234.984           Name:            OB_FLASH
+T3BD4 000:234.992           MaxSize:         0x00000010
+T3BD4 000:235.000           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F002Xxx_OPT.FLM
+T3BD4 000:235.007           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:235.015       FlashBankInfo:
+T3BD4 000:235.022         Name:            OTP_FLASH
+T3BD4 000:235.030         BaseAddr:        0x1FFF0280
+T3BD4 000:235.069         AlwaysPresent:   1
+T3BD4 000:235.078         LoaderInfo:
+T3BD4 000:235.086           Name:            OTP_FLASH
+T3BD4 000:235.093           MaxSize:         0x00000080
+T3BD4 000:235.101           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F0\PY32F002Xxx_OTP.FLM
+T3BD4 000:235.109           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:235.119     Device entry created:  PY32F403xB
+T3BD4 000:235.124       ChipInfo:
+T3BD4 000:235.131         Vendor:          Puya
+T3BD4 000:235.139         Name:            PY32F403xB
+T3BD4 000:235.146         WorkRAMAddr:     0x20000000
+T3BD4 000:235.154         WorkRAMSize:     0x00010000
+T3BD4 000:235.162         Core:            JLINK_CORE_CORTEX_M4
+T3BD4 000:235.170       FlashBankInfo:
+T3BD4 000:235.177         Name:            MAIN_FLASH
+T3BD4 000:235.185         BaseAddr:        0x08000000
+T3BD4 000:235.226         AlwaysPresent:   1
+T3BD4 000:235.235         LoaderInfo:
+T3BD4 000:235.243           Name:            MAIN_FLASH
+T3BD4 000:235.250           MaxSize:         0x00020000
+T3BD4 000:235.258           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F4\PY32F403xx_128.FLM
+T3BD4 000:235.266           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:235.273       FlashBankInfo:
+T3BD4 000:235.280         Name:            OB_FLASH
+T3BD4 000:235.288         BaseAddr:        0x1FFF5000
+T3BD4 000:235.329         AlwaysPresent:   1
+T3BD4 000:235.337         LoaderInfo:
+T3BD4 000:235.345           Name:            OB_FLASH
+T3BD4 000:235.352           MaxSize:         0x00000010
+T3BD4 000:235.360           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F4\PY32F403xx_OPT.FLM
+T3BD4 000:235.371           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:235.382     Device entry created:  PY32F403xC
+T3BD4 000:235.387       ChipInfo:
+T3BD4 000:235.394         Vendor:          Puya
+T3BD4 000:235.402         Name:            PY32F403xC
+T3BD4 000:235.410         WorkRAMAddr:     0x20000000
+T3BD4 000:235.417         WorkRAMSize:     0x00010000
+T3BD4 000:235.426         Core:            JLINK_CORE_CORTEX_M4
+T3BD4 000:235.434       FlashBankInfo:
+T3BD4 000:235.441         Name:            MAIN_FLASH
+T3BD4 000:235.449         BaseAddr:        0x08000000
+T3BD4 000:235.491         AlwaysPresent:   1
+T3BD4 000:235.500         LoaderInfo:
+T3BD4 000:235.507           Name:            MAIN_FLASH
+T3BD4 000:235.515           MaxSize:         0x00040000
+T3BD4 000:235.523           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F4\PY32F403xx_256.FLM
+T3BD4 000:235.530           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:235.538       FlashBankInfo:
+T3BD4 000:235.545         Name:            OB_FLASH
+T3BD4 000:235.552         BaseAddr:        0x1FFF5000
+T3BD4 000:235.592         AlwaysPresent:   1
+T3BD4 000:235.601         LoaderInfo:
+T3BD4 000:235.608           Name:            OB_FLASH
+T3BD4 000:235.616           MaxSize:         0x00000010
+T3BD4 000:235.624           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F4\PY32F403xx_OPT.FLM
+T3BD4 000:235.631           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:235.640     Device entry created:  PY32F403xD
+T3BD4 000:235.646       ChipInfo:
+T3BD4 000:235.653         Vendor:          Puya
+T3BD4 000:235.661         Name:            PY32F403xD
+T3BD4 000:235.668         WorkRAMAddr:     0x20000000
+T3BD4 000:235.676         WorkRAMSize:     0x00010000
+T3BD4 000:235.684         Core:            JLINK_CORE_CORTEX_M4
+T3BD4 000:235.692       FlashBankInfo:
+T3BD4 000:235.699         Name:            MAIN_FLASH
+T3BD4 000:235.706         BaseAddr:        0x08000000
+T3BD4 000:235.751         AlwaysPresent:   1
+T3BD4 000:235.764         LoaderInfo:
+T3BD4 000:235.773           Name:            MAIN_FLASH
+T3BD4 000:235.783           MaxSize:         0x00060000
+T3BD4 000:235.793           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F4\PY32F403xx_384.FLM
+T3BD4 000:235.802           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:235.809       FlashBankInfo:
+T3BD4 000:235.817         Name:            OB_FLASH
+T3BD4 000:235.825         BaseAddr:        0x1FFF5000
+T3BD4 000:235.870         AlwaysPresent:   1
+T3BD4 000:235.879         LoaderInfo:
+T3BD4 000:235.887           Name:            OB_FLASH
+T3BD4 000:235.894           MaxSize:         0x00000010
+T3BD4 000:235.902           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F4\PY32F403xx_OPT.FLM
+T3BD4 000:235.910           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:235.920     Device entry created:  PY32F410xB
+T3BD4 000:235.925       ChipInfo:
+T3BD4 000:235.932         Vendor:          Puya
+T3BD4 000:235.940         Name:            PY32F410xB
+T3BD4 000:235.947         WorkRAMAddr:     0x20000000
+T3BD4 000:235.955         WorkRAMSize:     0x00004000
+T3BD4 000:235.963         Core:            JLINK_CORE_CORTEX_M4
+T3BD4 000:235.971       FlashBankInfo:
+T3BD4 000:235.978         Name:            MAIN_FLASH
+T3BD4 000:235.986         BaseAddr:        0x08000000
+T3BD4 000:236.026         AlwaysPresent:   1
+T3BD4 000:236.035         LoaderInfo:
+T3BD4 000:236.043           Name:            MAIN_FLASH
+T3BD4 000:236.050           MaxSize:         0x00020000
+T3BD4 000:236.058           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F4\PY32F410xx_128.FLM
+T3BD4 000:236.066           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:236.073       FlashBankInfo:
+T3BD4 000:236.081         Name:            OB_FLASH
+T3BD4 000:236.088         BaseAddr:        0x1FFF1100
+T3BD4 000:236.133         AlwaysPresent:   1
+T3BD4 000:236.142         LoaderInfo:
+T3BD4 000:236.149           Name:            OB_FLASH
+T3BD4 000:236.157           MaxSize:         0x00000020
+T3BD4 000:236.165           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F4\PY32F410xx_OPT.FLM
+T3BD4 000:236.174           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:236.184       FlashBankInfo:
+T3BD4 000:236.195         Name:            OTP_FLASH
+T3BD4 000:236.205         BaseAddr:        0x1FFF1080
+T3BD4 000:236.259         AlwaysPresent:   1
+T3BD4 000:236.269         LoaderInfo:
+T3BD4 000:236.277           Name:            OTP_FLASH
+T3BD4 000:236.286           MaxSize:         0x00000080
+T3BD4 000:236.297           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32F4\PY32F410xx_OTP.FLM
+T3BD4 000:236.309           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:236.322     Device entry created:  PY32L020x5
+T3BD4 000:236.328       ChipInfo:
+T3BD4 000:236.338         Vendor:          Puya
+T3BD4 000:236.348         Name:            PY32L020x5
+T3BD4 000:236.358         WorkRAMAddr:     0x20000000
+T3BD4 000:236.369         WorkRAMSize:     0x00000C00
+T3BD4 000:236.379         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:236.390       FlashBankInfo:
+T3BD4 000:236.400         Name:            MAIN_FLASH
+T3BD4 000:236.410         BaseAddr:        0x08000000
+T3BD4 000:236.472         AlwaysPresent:   1
+T3BD4 000:236.481         LoaderInfo:
+T3BD4 000:236.489           Name:            MAIN_FLASH
+T3BD4 000:236.496           MaxSize:         0x00006000
+T3BD4 000:236.504           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32L0\PY32L020xx_24.FLM
+T3BD4 000:236.512           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:236.519       FlashBankInfo:
+T3BD4 000:236.527         Name:            OB_FLASH
+T3BD4 000:236.534         BaseAddr:        0x1FFF0080
+T3BD4 000:236.575         AlwaysPresent:   1
+T3BD4 000:236.584         LoaderInfo:
+T3BD4 000:236.592           Name:            OB_FLASH
+T3BD4 000:236.599           MaxSize:         0x00000010
+T3BD4 000:236.607           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32L0\PY32L020xx_OPT.FLM
+T3BD4 000:236.615           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:236.622       FlashBankInfo:
+T3BD4 000:236.630         Name:            OTP_FLASH
+T3BD4 000:236.637         BaseAddr:        0x1FFF0280
+T3BD4 000:236.678         AlwaysPresent:   1
+T3BD4 000:236.687         LoaderInfo:
+T3BD4 000:236.694           Name:            OTP_FLASH
+T3BD4 000:236.702           MaxSize:         0x00000080
+T3BD4 000:236.710           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32L0\PY32L020xx_OTP.FLM
+T3BD4 000:236.717           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:236.727     Device entry created:  PY32M010x5
+T3BD4 000:236.732       ChipInfo:
+T3BD4 000:236.740         Vendor:          Puya
+T3BD4 000:236.750         Name:            PY32M010x5
+T3BD4 000:236.759         WorkRAMAddr:     0x20000000
+T3BD4 000:236.766         WorkRAMSize:     0x00000C00
+T3BD4 000:236.774         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:236.781       FlashBankInfo:
+T3BD4 000:236.789         Name:            MAIN_FLASH
+T3BD4 000:236.796         BaseAddr:        0x08000000
+T3BD4 000:236.841         AlwaysPresent:   1
+T3BD4 000:236.850         LoaderInfo:
+T3BD4 000:236.857           Name:            MAIN_FLASH
+T3BD4 000:236.865           MaxSize:         0x00006000
+T3BD4 000:236.873           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32M010xx_24.FLM
+T3BD4 000:236.880           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:236.888       FlashBankInfo:
+T3BD4 000:236.895         Name:            OB_FLASH
+T3BD4 000:236.903         BaseAddr:        0x1FFF0080
+T3BD4 000:236.942         AlwaysPresent:   1
+T3BD4 000:236.951         LoaderInfo:
+T3BD4 000:236.963           Name:            OB_FLASH
+T3BD4 000:236.970           MaxSize:         0x00000010
+T3BD4 000:236.978           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32M010xx_OPT.FLM
+T3BD4 000:236.986           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:236.993       FlashBankInfo:
+T3BD4 000:237.001         Name:            OTP_FLASH
+T3BD4 000:237.008         BaseAddr:        0x1FFF0280
+T3BD4 000:237.049         AlwaysPresent:   1
+T3BD4 000:237.058         LoaderInfo:
+T3BD4 000:237.066           Name:            OTP_FLASH
+T3BD4 000:237.074           MaxSize:         0x00000080
+T3BD4 000:237.082           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32M010xx_OTP.FLM
+T3BD4 000:237.089           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:237.098     Device entry created:  PY32M020x6
+T3BD4 000:237.103       ChipInfo:
+T3BD4 000:237.111         Vendor:          Puya
+T3BD4 000:237.118         Name:            PY32M020x6
+T3BD4 000:237.126         WorkRAMAddr:     0x20000000
+T3BD4 000:237.134         WorkRAMSize:     0x00001000
+T3BD4 000:237.141         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:237.149       FlashBankInfo:
+T3BD4 000:237.156         Name:            MAIN_FLASH
+T3BD4 000:237.164         BaseAddr:        0x08000000
+T3BD4 000:237.205         AlwaysPresent:   1
+T3BD4 000:237.214         LoaderInfo:
+T3BD4 000:237.222           Name:            MAIN_FLASH
+T3BD4 000:237.229           MaxSize:         0x00008000
+T3BD4 000:237.237           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32M020xx_32.FLM
+T3BD4 000:237.245           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:237.252       FlashBankInfo:
+T3BD4 000:237.260         Name:            OB_FLASH
+T3BD4 000:237.267         BaseAddr:        0x1FFF0E80
+T3BD4 000:237.308         AlwaysPresent:   1
+T3BD4 000:237.317         LoaderInfo:
+T3BD4 000:237.325           Name:            OB_FLASH
+T3BD4 000:237.332           MaxSize:         0x00000010
+T3BD4 000:237.340           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32M020xx_OPT.FLM
+T3BD4 000:237.350           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:237.362     Device entry created:  PY32M030x8
+T3BD4 000:237.371       ChipInfo:
+T3BD4 000:237.381         Vendor:          Puya
+T3BD4 000:237.391         Name:            PY32M030x8
+T3BD4 000:237.402         WorkRAMAddr:     0x20000000
+T3BD4 000:237.411         WorkRAMSize:     0x00002000
+T3BD4 000:237.419         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:237.426       FlashBankInfo:
+T3BD4 000:237.434         Name:            MAIN_FLASH
+T3BD4 000:237.441         BaseAddr:        0x08000000
+T3BD4 000:237.507         AlwaysPresent:   1
+T3BD4 000:237.521         LoaderInfo:
+T3BD4 000:237.531           Name:            MAIN_FLASH
+T3BD4 000:237.542           MaxSize:         0x00010000
+T3BD4 000:237.552           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32M030xx_64.FLM
+T3BD4 000:237.563           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:237.573       FlashBankInfo:
+T3BD4 000:237.581         Name:            OB_FLASH
+T3BD4 000:237.588         BaseAddr:        0x1FFF0E80
+T3BD4 000:237.636         AlwaysPresent:   1
+T3BD4 000:237.646         LoaderInfo:
+T3BD4 000:237.653           Name:            OB_FLASH
+T3BD4 000:237.661           MaxSize:         0x00000010
+T3BD4 000:237.669           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32M030xx_OPT.FLM
+T3BD4 000:237.676           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:237.686     Device entry created:  PY32MD310x8
+T3BD4 000:237.691       ChipInfo:
+T3BD4 000:237.699         Vendor:          Puya
+T3BD4 000:237.706         Name:            PY32MD310x8
+T3BD4 000:237.714         WorkRAMAddr:     0x20000000
+T3BD4 000:237.722         WorkRAMSize:     0x00002000
+T3BD4 000:237.729         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:237.741       FlashBankInfo:
+T3BD4 000:237.752         Name:            MAIN_FLASH
+T3BD4 000:237.760         BaseAddr:        0x08000000
+T3BD4 000:237.817         AlwaysPresent:   1
+T3BD4 000:237.826         LoaderInfo:
+T3BD4 000:237.834           Name:            MAIN_FLASH
+T3BD4 000:237.841           MaxSize:         0x00010000
+T3BD4 000:237.849           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32MD310xx_64.FLM
+T3BD4 000:237.857           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:237.864       FlashBankInfo:
+T3BD4 000:237.872         Name:            OB_FLASH
+T3BD4 000:237.880         BaseAddr:        0x1FFF0E80
+T3BD4 000:237.920         AlwaysPresent:   1
+T3BD4 000:237.929         LoaderInfo:
+T3BD4 000:237.937           Name:            OB_FLASH
+T3BD4 000:237.944           MaxSize:         0x00000010
+T3BD4 000:237.952           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32MD310xx_OPT.FLM
+T3BD4 000:237.960           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:237.970     Device entry created:  PY32MD320x8
+T3BD4 000:237.976       ChipInfo:
+T3BD4 000:237.983         Vendor:          Puya
+T3BD4 000:237.990         Name:            PY32MD320x8
+T3BD4 000:237.998         WorkRAMAddr:     0x20000000
+T3BD4 000:238.006         WorkRAMSize:     0x00002000
+T3BD4 000:238.013         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:238.021       FlashBankInfo:
+T3BD4 000:238.028         Name:            MAIN_FLASH
+T3BD4 000:238.036         BaseAddr:        0x08000000
+T3BD4 000:238.099         AlwaysPresent:   1
+T3BD4 000:238.108         LoaderInfo:
+T3BD4 000:238.115           Name:            MAIN_FLASH
+T3BD4 000:238.123           MaxSize:         0x00010000
+T3BD4 000:238.131           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32MD320xx_64.FLM
+T3BD4 000:238.138           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:238.146       FlashBankInfo:
+T3BD4 000:238.153         Name:            OB_FLASH
+T3BD4 000:238.161         BaseAddr:        0x1FFF0E80
+T3BD4 000:238.205         AlwaysPresent:   1
+T3BD4 000:238.218         LoaderInfo:
+T3BD4 000:238.229           Name:            OB_FLASH
+T3BD4 000:238.239           MaxSize:         0x00000010
+T3BD4 000:238.250           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32MD320xx_OPT.FLM
+T3BD4 000:238.262           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:238.275     Device entry created:  PY32M031x8
+T3BD4 000:238.281       ChipInfo:
+T3BD4 000:238.288         Vendor:          Puya
+T3BD4 000:238.296         Name:            PY32M031x8
+T3BD4 000:238.303         WorkRAMAddr:     0x20000000
+T3BD4 000:238.311         WorkRAMSize:     0x00002000
+T3BD4 000:238.318         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:238.326       FlashBankInfo:
+T3BD4 000:238.333         Name:            MAIN_FLASH
+T3BD4 000:238.341         BaseAddr:        0x08000000
+T3BD4 000:238.390         AlwaysPresent:   1
+T3BD4 000:238.399         LoaderInfo:
+T3BD4 000:238.406           Name:            MAIN_FLASH
+T3BD4 000:238.414           MaxSize:         0x00010000
+T3BD4 000:238.422           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32M031xx_64.FLM
+T3BD4 000:238.435           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:238.443       FlashBankInfo:
+T3BD4 000:238.450         Name:            OB_FLASH
+T3BD4 000:238.458         BaseAddr:        0x1FFF0E80
+T3BD4 000:238.501         AlwaysPresent:   1
+T3BD4 000:238.510         LoaderInfo:
+T3BD4 000:238.518           Name:            OB_FLASH
+T3BD4 000:238.525           MaxSize:         0x00000010
+T3BD4 000:238.533           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32M031xx_OPT.FLM
+T3BD4 000:238.541           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:238.548       FlashBankInfo:
+T3BD4 000:238.556         Name:            OTP_FLASH
+T3BD4 000:238.567         BaseAddr:        0x1FFF0D00
+T3BD4 000:238.608         AlwaysPresent:   1
+T3BD4 000:238.618         LoaderInfo:
+T3BD4 000:238.625           Name:            OTP_FLASH
+T3BD4 000:238.633           MaxSize:         0x00000080
+T3BD4 000:238.641           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32M031xx_OTP.FLM
+T3BD4 000:238.648           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:238.682     Device entry created:  PY32MD410x8
+T3BD4 000:238.689       ChipInfo:
+T3BD4 000:238.696         Vendor:          Puya
+T3BD4 000:238.704         Name:            PY32MD410x8
+T3BD4 000:238.711         WorkRAMAddr:     0x20000000
+T3BD4 000:238.719         WorkRAMSize:     0x00002000
+T3BD4 000:238.727         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:238.737       FlashBankInfo:
+T3BD4 000:238.747         Name:            MAIN_FLASH
+T3BD4 000:238.759         BaseAddr:        0x08000000
+T3BD4 000:238.822         AlwaysPresent:   1
+T3BD4 000:238.832         LoaderInfo:
+T3BD4 000:238.840           Name:            MAIN_FLASH
+T3BD4 000:238.847           MaxSize:         0x00010000
+T3BD4 000:238.855           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32MD410xx_64.FLM
+T3BD4 000:238.863           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:238.870       FlashBankInfo:
+T3BD4 000:238.878         Name:            OB_FLASH
+T3BD4 000:238.885         BaseAddr:        0x1FFF0E80
+T3BD4 000:238.927         AlwaysPresent:   1
+T3BD4 000:238.936         LoaderInfo:
+T3BD4 000:238.943           Name:            OB_FLASH
+T3BD4 000:238.951           MaxSize:         0x00000010
+T3BD4 000:238.959           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32MD410xx_OPT.FLM
+T3BD4 000:238.967           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:238.974       FlashBankInfo:
+T3BD4 000:238.981         Name:            OTP_FLASH
+T3BD4 000:238.989         BaseAddr:        0x1FFF0D00
+T3BD4 000:239.030         AlwaysPresent:   1
+T3BD4 000:239.039         LoaderInfo:
+T3BD4 000:239.046           Name:            OTP_FLASH
+T3BD4 000:239.054           MaxSize:         0x00000080
+T3BD4 000:239.062           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32MD410xx_OTP.FLM
+T3BD4 000:239.069           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:239.079     Device entry created:  PY32MD420x8
+T3BD4 000:239.085       ChipInfo:
+T3BD4 000:239.092         Vendor:          Puya
+T3BD4 000:239.100         Name:            PY32MD420x8
+T3BD4 000:239.107         WorkRAMAddr:     0x20000000
+T3BD4 000:239.115         WorkRAMSize:     0x00002000
+T3BD4 000:239.123         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:239.130       FlashBankInfo:
+T3BD4 000:239.138         Name:            MAIN_FLASH
+T3BD4 000:239.145         BaseAddr:        0x08000000
+T3BD4 000:239.186         AlwaysPresent:   1
+T3BD4 000:239.195         LoaderInfo:
+T3BD4 000:239.203           Name:            MAIN_FLASH
+T3BD4 000:239.210           MaxSize:         0x00010000
+T3BD4 000:239.218           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32MD420xx_64.FLM
+T3BD4 000:239.226           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:239.233       FlashBankInfo:
+T3BD4 000:239.241         Name:            OB_FLASH
+T3BD4 000:239.248         BaseAddr:        0x1FFF0E80
+T3BD4 000:239.288         AlwaysPresent:   1
+T3BD4 000:239.298         LoaderInfo:
+T3BD4 000:239.305           Name:            OB_FLASH
+T3BD4 000:239.313           MaxSize:         0x00000010
+T3BD4 000:239.320           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32MD420xx_OPT.FLM
+T3BD4 000:239.328           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:239.336       FlashBankInfo:
+T3BD4 000:239.343         Name:            OTP_FLASH
+T3BD4 000:239.351         BaseAddr:        0x1FFF0D00
+T3BD4 000:239.391         AlwaysPresent:   1
+T3BD4 000:239.404         LoaderInfo:
+T3BD4 000:239.411           Name:            OTP_FLASH
+T3BD4 000:239.419           MaxSize:         0x00000080
+T3BD4 000:239.427           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32MD420xx_OTP.FLM
+T3BD4 000:239.434           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:239.444     Device entry created:  PY32M070xB
+T3BD4 000:239.449       ChipInfo:
+T3BD4 000:239.457         Vendor:          Puya
+T3BD4 000:239.464         Name:            PY32M070xB
+T3BD4 000:239.472         WorkRAMAddr:     0x20000000
+T3BD4 000:239.480         WorkRAMSize:     0x00004000
+T3BD4 000:239.487         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:239.495       FlashBankInfo:
+T3BD4 000:239.502         Name:            MAIN_FLASH
+T3BD4 000:239.510         BaseAddr:        0x08000000
+T3BD4 000:239.552         AlwaysPresent:   1
+T3BD4 000:239.561         LoaderInfo:
+T3BD4 000:239.568           Name:            MAIN_FLASH
+T3BD4 000:239.576           MaxSize:         0x00020000
+T3BD4 000:239.584           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32M070xx_128.FLM
+T3BD4 000:239.591           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:239.599       FlashBankInfo:
+T3BD4 000:239.607         Name:            OB_FLASH
+T3BD4 000:239.614         BaseAddr:        0x1FFF3100
+T3BD4 000:239.654         AlwaysPresent:   1
+T3BD4 000:239.663         LoaderInfo:
+T3BD4 000:239.670           Name:            OB_FLASH
+T3BD4 000:239.678           MaxSize:         0x00000020
+T3BD4 000:239.686           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32M\PY32M070xx_OPT.FLM
+T3BD4 000:239.694           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:239.732     Device entry created:  PY32T020x5
+T3BD4 000:239.738       ChipInfo:
+T3BD4 000:239.748         Vendor:          Puya
+T3BD4 000:239.758         Name:            PY32T020x5
+T3BD4 000:239.766         WorkRAMAddr:     0x20000000
+T3BD4 000:239.774         WorkRAMSize:     0x00000800
+T3BD4 000:239.782         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:239.789       FlashBankInfo:
+T3BD4 000:239.797         Name:            MAIN_FLASH
+T3BD4 000:239.804         BaseAddr:        0x08000000
+T3BD4 000:239.850         AlwaysPresent:   1
+T3BD4 000:239.859         LoaderInfo:
+T3BD4 000:239.867           Name:            MAIN_FLASH
+T3BD4 000:239.874           MaxSize:         0x00005000
+T3BD4 000:239.882           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32T0\PY32T020xx_20.FLM
+T3BD4 000:239.890           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:239.897       FlashBankInfo:
+T3BD4 000:239.905         Name:            OB_FLASH
+T3BD4 000:239.912         BaseAddr:        0x1FFF0080
+T3BD4 000:239.953         AlwaysPresent:   1
+T3BD4 000:239.963         LoaderInfo:
+T3BD4 000:239.972           Name:            OB_FLASH
+T3BD4 000:239.981           MaxSize:         0x00000010
+T3BD4 000:239.990           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32T0\PY32T020xx_OPT.FLM
+T3BD4 000:239.998           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:240.005       FlashBankInfo:
+T3BD4 000:240.013         Name:            OTP_FLASH
+T3BD4 000:240.020         BaseAddr:        0x1FFF0280
+T3BD4 000:240.061         AlwaysPresent:   1
+T3BD4 000:240.070         LoaderInfo:
+T3BD4 000:240.077           Name:            OTP_FLASH
+T3BD4 000:240.085           MaxSize:         0x00000080
+T3BD4 000:240.093           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32T0\PY32T020xx_OTP.FLM
+T3BD4 000:240.100           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:240.110     Device entry created:  PY32T020x6
+T3BD4 000:240.115       ChipInfo:
+T3BD4 000:240.123         Vendor:          Puya
+T3BD4 000:240.130         Name:            PY32T020x6
+T3BD4 000:240.138         WorkRAMAddr:     0x20000000
+T3BD4 000:240.145         WorkRAMSize:     0x00001000
+T3BD4 000:240.156         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:240.164       FlashBankInfo:
+T3BD4 000:240.171         Name:            MAIN_FLASH
+T3BD4 000:240.179         BaseAddr:        0x08000000
+T3BD4 000:240.221         AlwaysPresent:   1
+T3BD4 000:240.230         LoaderInfo:
+T3BD4 000:240.237           Name:            MAIN_FLASH
+T3BD4 000:240.245           MaxSize:         0x00008000
+T3BD4 000:240.252           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32T0\PY32T020xx_32.FLM
+T3BD4 000:240.260           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:240.267       FlashBankInfo:
+T3BD4 000:240.275         Name:            OB_FLASH
+T3BD4 000:240.282         BaseAddr:        0x1FFF0080
+T3BD4 000:240.322         AlwaysPresent:   1
+T3BD4 000:240.331         LoaderInfo:
+T3BD4 000:240.339           Name:            OB_FLASH
+T3BD4 000:240.346           MaxSize:         0x00000010
+T3BD4 000:240.354           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32T0\PY32T020xx_OPT.FLM
+T3BD4 000:240.362           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:240.369       FlashBankInfo:
+T3BD4 000:240.377         Name:            OTP_FLASH
+T3BD4 000:240.384         BaseAddr:        0x1FFF0280
+T3BD4 000:240.424         AlwaysPresent:   1
+T3BD4 000:240.438         LoaderInfo:
+T3BD4 000:240.446           Name:            OTP_FLASH
+T3BD4 000:240.454           MaxSize:         0x00000080
+T3BD4 000:240.462           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32T0\PY32T020xx_OTP.FLM
+T3BD4 000:240.469           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:240.479     Device entry created:  PY32T090xB
+T3BD4 000:240.484       ChipInfo:
+T3BD4 000:240.492         Vendor:          Puya
+T3BD4 000:240.499         Name:            PY32T090xB
+T3BD4 000:240.507         WorkRAMAddr:     0x20000000
+T3BD4 000:240.514         WorkRAMSize:     0x00004000
+T3BD4 000:240.522         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:240.530       FlashBankInfo:
+T3BD4 000:240.537         Name:            MAIN_FLASH
+T3BD4 000:240.545         BaseAddr:        0x08000000
+T3BD4 000:240.587         AlwaysPresent:   1
+T3BD4 000:240.596         LoaderInfo:
+T3BD4 000:240.604           Name:            MAIN_FLASH
+T3BD4 000:240.611           MaxSize:         0x00020000
+T3BD4 000:240.619           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32T0\PY32T092xx_128.FLM
+T3BD4 000:240.627           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:240.635       FlashBankInfo:
+T3BD4 000:240.642         Name:            OB_FLASH
+T3BD4 000:240.650         BaseAddr:        0x1FFF1D00
+T3BD4 000:240.690         AlwaysPresent:   1
+T3BD4 000:240.699         LoaderInfo:
+T3BD4 000:240.707           Name:            OB_FLASH
+T3BD4 000:240.714           MaxSize:         0x00000040
+T3BD4 000:240.722           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32T0\PY32T092xx_OPT.FLM
+T3BD4 000:240.730           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:240.737       FlashBankInfo:
+T3BD4 000:240.747         Name:            OTP_FLASH
+T3BD4 000:240.756         BaseAddr:        0x1FFF1A00
+T3BD4 000:240.799         AlwaysPresent:   1
+T3BD4 000:240.808         LoaderInfo:
+T3BD4 000:240.816           Name:            OTP_FLASH
+T3BD4 000:240.823           MaxSize:         0x00000100
+T3BD4 000:240.831           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32T0\PY32T092xx_OTP.FLM
+T3BD4 000:240.839           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:240.849     Device entry created:  PY32T090xC
+T3BD4 000:240.854       ChipInfo:
+T3BD4 000:240.862         Vendor:          Puya
+T3BD4 000:240.869         Name:            PY32T090xC
+T3BD4 000:240.877         WorkRAMAddr:     0x20000000
+T3BD4 000:240.884         WorkRAMSize:     0x00008000
+T3BD4 000:240.892         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:240.899       FlashBankInfo:
+T3BD4 000:240.910         Name:            MAIN_FLASH
+T3BD4 000:240.918         BaseAddr:        0x08000000
+T3BD4 000:240.960         AlwaysPresent:   1
+T3BD4 000:240.969         LoaderInfo:
+T3BD4 000:240.976           Name:            MAIN_FLASH
+T3BD4 000:240.984           MaxSize:         0x00040000
+T3BD4 000:240.992           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32T0\PY32T092xx_256.FLM
+T3BD4 000:240.999           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:241.007       FlashBankInfo:
+T3BD4 000:241.014         Name:            OB_FLASH
+T3BD4 000:241.022         BaseAddr:        0x1FFF1D00
+T3BD4 000:241.062         AlwaysPresent:   1
+T3BD4 000:241.071         LoaderInfo:
+T3BD4 000:241.078           Name:            OB_FLASH
+T3BD4 000:241.086           MaxSize:         0x00000040
+T3BD4 000:241.093           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32T0\PY32T092xx_OPT.FLM
+T3BD4 000:241.101           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:241.108       FlashBankInfo:
+T3BD4 000:241.116         Name:            OTP_FLASH
+T3BD4 000:241.123         BaseAddr:        0x1FFF1A00
+T3BD4 000:241.163         AlwaysPresent:   1
+T3BD4 000:241.172         LoaderInfo:
+T3BD4 000:241.179           Name:            OTP_FLASH
+T3BD4 000:241.187           MaxSize:         0x00000100
+T3BD4 000:241.195           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32T0\PY32T092xx_OTP.FLM
+T3BD4 000:241.202           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:241.212     Device entry created:  PY32T092xC
+T3BD4 000:241.217       ChipInfo:
+T3BD4 000:241.224         Vendor:          Puya
+T3BD4 000:241.232         Name:            PY32T092xC
+T3BD4 000:241.239         WorkRAMAddr:     0x20000000
+T3BD4 000:241.247         WorkRAMSize:     0x00008000
+T3BD4 000:241.255         Core:            JLINK_CORE_CORTEX_M0
+T3BD4 000:241.262       FlashBankInfo:
+T3BD4 000:241.269         Name:            MAIN_FLASH
+T3BD4 000:241.277         BaseAddr:        0x08000000
+T3BD4 000:241.317         AlwaysPresent:   1
+T3BD4 000:241.326         LoaderInfo:
+T3BD4 000:241.334           Name:            MAIN_FLASH
+T3BD4 000:241.341           MaxSize:         0x00040000
+T3BD4 000:241.349           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32T0\PY32T092xx_256.FLM
+T3BD4 000:241.356           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:241.364       FlashBankInfo:
+T3BD4 000:241.371         Name:            OB_FLASH
+T3BD4 000:241.379         BaseAddr:        0x1FFF1D00
+T3BD4 000:241.418         AlwaysPresent:   1
+T3BD4 000:241.427         LoaderInfo:
+T3BD4 000:241.435           Name:            OB_FLASH
+T3BD4 000:241.442           MaxSize:         0x00000040
+T3BD4 000:241.450           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32T0\PY32T092xx_OPT.FLM
+T3BD4 000:241.458           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:241.465       FlashBankInfo:
+T3BD4 000:241.472         Name:            OTP_FLASH
+T3BD4 000:241.480         BaseAddr:        0x1FFF1A00
+T3BD4 000:241.519         AlwaysPresent:   1
+T3BD4 000:241.528         LoaderInfo:
+T3BD4 000:241.536           Name:            OTP_FLASH
+T3BD4 000:241.543           MaxSize:         0x00000100
+T3BD4 000:241.551           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\PUYA\PY32T0\PY32T092xx_OTP.FLM
+T3BD4 000:241.559           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:241.948   XML file found at: C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\Devices.xml
+T3BD4 000:242.598   C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\Devices.xml evaluated successfully.
+T3BD4 000:242.608     Device entry modified: HC32L176
+T3BD4 000:242.615       FlashBankInfo:
+T3BD4 000:242.623         Name:            Flash_128K
+T3BD4 000:242.672         AlwaysPresent:   1
+T3BD4 000:242.681         LoaderInfo:
+T3BD4 000:242.688           Name:            Flash_128K
+T3BD4 000:242.700           MaxSize:         0x00020000
+T3BD4 000:242.708           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32L17X_128K.FLM
+T3BD4 000:242.716           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:242.726     Device entry modified: HC32L136
+T3BD4 000:242.732       FlashBankInfo:
+T3BD4 000:242.740         Name:            Flash_64K
+T3BD4 000:242.789         AlwaysPresent:   1
+T3BD4 000:242.799         LoaderInfo:
+T3BD4 000:242.806           Name:            Flash_64K
+T3BD4 000:242.814           MaxSize:         0x00010000
+T3BD4 000:242.822           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32L136_64K.FLM
+T3BD4 000:242.829           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:242.838     Device entry modified: HC32L130
+T3BD4 000:242.844       FlashBankInfo:
+T3BD4 000:242.852         Name:            Flash_64K
+T3BD4 000:242.893         AlwaysPresent:   1
+T3BD4 000:242.902         LoaderInfo:
+T3BD4 000:242.910           Name:            Flash_64K
+T3BD4 000:242.917           MaxSize:         0x00010000
+T3BD4 000:242.925           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32L130_64K.FLM
+T3BD4 000:242.933           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:242.942     Device entry modified: HC32F030
+T3BD4 000:242.948       FlashBankInfo:
+T3BD4 000:242.955         Name:            Flash_64K
+T3BD4 000:242.997         AlwaysPresent:   1
+T3BD4 000:243.006         LoaderInfo:
+T3BD4 000:243.014           Name:            Flash_64K
+T3BD4 000:243.022           MaxSize:         0x00010000
+T3BD4 000:243.029           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32F030_64K.FLM
+T3BD4 000:243.037           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:243.046     Device entry modified: HC32L110x4
+T3BD4 000:243.052       FlashBankInfo:
+T3BD4 000:243.059         Name:            Flash_16K
+T3BD4 000:243.100         AlwaysPresent:   1
+T3BD4 000:243.109         LoaderInfo:
+T3BD4 000:243.117           Name:            Flash_16K
+T3BD4 000:243.124           MaxSize:         0x00004000
+T3BD4 000:243.132           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\HC32L110B4_C4.FLM
+T3BD4 000:243.140           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:243.149     Device entry modified: HC32L110x6
+T3BD4 000:243.155       FlashBankInfo:
+T3BD4 000:243.162         Name:            Flash_32K
+T3BD4 000:243.205         AlwaysPresent:   1
+T3BD4 000:243.216     Device entry modified: HC32F003
+T3BD4 000:243.222       FlashBankInfo:
+T3BD4 000:243.230         Name:            Flash_16K
+T3BD4 000:243.271         AlwaysPresent:   1
+T3BD4 000:243.280         LoaderInfo:
+T3BD4 000:243.288           Name:            Flash_16K
+T3BD4 000:243.295           MaxSize:         0x00004000
+T3BD4 000:243.303           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\HC32F003.FLM
+T3BD4 000:243.311           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:243.320     Device entry modified: HC32F005
+T3BD4 000:243.325       FlashBankInfo:
+T3BD4 000:243.333         Name:            Flash_32K
+T3BD4 000:243.374         AlwaysPresent:   1
+T3BD4 000:243.383         LoaderInfo:
+T3BD4 000:243.390           Name:            Flash_32K
+T3BD4 000:243.398           MaxSize:         0x00008000
+T3BD4 000:243.406           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\HC32F005.FLM
+T3BD4 000:243.413           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:243.423     Device entry modified: HC32L15
+T3BD4 000:243.428       FlashBankInfo:
+T3BD4 000:243.436         Name:            Flash_128K
+T3BD4 000:243.477         AlwaysPresent:   1
+T3BD4 000:243.486         LoaderInfo:
+T3BD4 000:243.493           Name:            Flash_128K
+T3BD4 000:243.501           MaxSize:         0x00020000
+T3BD4 000:243.508           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\HC32L15.FLM
+T3BD4 000:243.519           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:243.528     Device entry modified: HC32F_M14
+T3BD4 000:243.534       FlashBankInfo:
+T3BD4 000:243.541         Name:            Flash_128K
+T3BD4 000:243.583         AlwaysPresent:   1
+T3BD4 000:243.592         LoaderInfo:
+T3BD4 000:243.600           Name:            Flash_128K
+T3BD4 000:243.607           MaxSize:         0x00020000
+T3BD4 000:243.615           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\HC32F_M14.FLM
+T3BD4 000:243.623           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:243.632     Device entry modified: HC32L19x
+T3BD4 000:243.638       FlashBankInfo:
+T3BD4 000:243.645         Name:            Flash_256K
+T3BD4 000:243.687         AlwaysPresent:   1
+T3BD4 000:243.696         LoaderInfo:
+T3BD4 000:243.703           Name:            Flash_256K
+T3BD4 000:243.711           MaxSize:         0x00040000
+T3BD4 000:243.719           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32L19X_256K.FLM
+T3BD4 000:243.726           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:243.735     Device entry modified: HC32F19x
+T3BD4 000:243.742       FlashBankInfo:
+T3BD4 000:243.752         Name:            Flash_256K
+T3BD4 000:243.797         AlwaysPresent:   1
+T3BD4 000:243.807         LoaderInfo:
+T3BD4 000:243.814           Name:            Flash_256K
+T3BD4 000:243.822           MaxSize:         0x00040000
+T3BD4 000:243.829           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32F19X_256K.FLM
+T3BD4 000:243.837           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:243.846     Device entry modified: HC32F17x
+T3BD4 000:243.852       FlashBankInfo:
+T3BD4 000:243.859         Name:            Flash_128K
+T3BD4 000:243.900         AlwaysPresent:   1
+T3BD4 000:243.909         LoaderInfo:
+T3BD4 000:243.917           Name:            Flash_128K
+T3BD4 000:243.924           MaxSize:         0x00020000
+T3BD4 000:243.932           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32F17X_128K.FLM
+T3BD4 000:243.940           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:243.949     Device entry modified: HC32L17x
+T3BD4 000:243.954       FlashBankInfo:
+T3BD4 000:243.962         Name:            Flash_128K
+T3BD4 000:244.002         AlwaysPresent:   1
+T3BD4 000:244.011         LoaderInfo:
+T3BD4 000:244.018           Name:            Flash_128K
+T3BD4 000:244.025           MaxSize:         0x00020000
+T3BD4 000:244.034           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32L17X_128K.FLM
+T3BD4 000:244.043           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:244.054     Device entry modified: HC32F072
+T3BD4 000:244.061       FlashBankInfo:
+T3BD4 000:244.068         Name:            Flash_128K
+T3BD4 000:244.109         AlwaysPresent:   1
+T3BD4 000:244.118         LoaderInfo:
+T3BD4 000:244.125           Name:            Flash_128K
+T3BD4 000:244.133           MaxSize:         0x00020000
+T3BD4 000:244.141           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32F072_128K.FLM
+T3BD4 000:244.148           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:244.157     Device entry modified: HC32L07X
+T3BD4 000:244.163       FlashBankInfo:
+T3BD4 000:244.170         Name:            Flash_128K
+T3BD4 000:244.211         AlwaysPresent:   1
+T3BD4 000:244.220         LoaderInfo:
+T3BD4 000:244.227           Name:            Flash_128K
+T3BD4 000:244.235           MaxSize:         0x00020000
+T3BD4 000:244.243           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\FlashHC32L07X_128K.FLM
+T3BD4 000:244.250           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:244.260     Device entry modified: HC32F120
+T3BD4 000:244.265       FlashBankInfo:
+T3BD4 000:244.273         Name:            Flash_64K
+T3BD4 000:244.313         AlwaysPresent:   1
+T3BD4 000:244.325         LoaderInfo:
+T3BD4 000:244.333           Name:            Flash_64K
+T3BD4 000:244.340           MaxSize:         0x00010000
+T3BD4 000:244.348           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\HC32F120.FLM
+T3BD4 000:244.356           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:244.364     Device entry modified: HC32M120
+T3BD4 000:244.370       FlashBankInfo:
+T3BD4 000:244.378         Name:            Flash_32K
+T3BD4 000:244.419         AlwaysPresent:   1
+T3BD4 000:244.428         LoaderInfo:
+T3BD4 000:244.436           Name:            Flash_32K
+T3BD4 000:244.450           MaxSize:         0x00008000
+T3BD4 000:244.458           Loader:          C:\Users\User\AppData\Roaming\SEGGER\JLinkDevices\XHSC\HC32\HC32M120.FLM
+T3BD4 000:244.465           LoaderType:      FLASH_ALGO_TYPE_OPEN
+T3BD4 000:245.749 - 49.711ms returns 0x00
+T3BD4 000:245.786 JLINK_ExecCommand("Device = PY32F040xB", ...). 
+T3BD4 000:246.004   Flash bank @ 0x08000000: SFL: Parsing sectorization info from ELF file
+T3BD4 000:246.014     FlashDevice.SectorInfo[0]: .SectorSize = 0x00002000, .SectorStartAddr = 0x00000000
+T3BD4 000:246.023   OFL: Init() present @ offset 0x00000189
+T3BD4 000:246.031   OFL: UnInit() present @ offset 0x000001E5
+T3BD4 000:246.038   OFL: EraseSector() present @ offset 0x0000028D
+T3BD4 000:246.046   OFL: ProgramPage() present @ offset 0x00000303
+T3BD4 000:246.053   OFL: EraseChip() present @ offset 0x000001FF
+T3BD4 000:246.060   OFL: BlankCheck() present @ offset 0x000002FD
+T3BD4 000:246.067   OFL: Verify() N/A
+T3BD4 000:246.075   OFL: SEGGER_FL_Erase() N/A
+T3BD4 000:246.082   OFL: SEGGER_OPEN_Erase() N/A
+T3BD4 000:246.089   OFL: SEGGER_FL_Program() N/A
+T3BD4 000:246.096   OFL: SEGGER_OPEN_Program() N/A
+T3BD4 000:246.103   OFL: SEGGER_FL_Read() N/A
+T3BD4 000:246.111   OFL: SEGGER_OPEN_Read() N/A
+T3BD4 000:246.118   OFL: SEGGER_FL_CalcCRC() N/A
+T3BD4 000:246.125   OFL: SEGGER_OPEN_CalcCRC() N/A
+T3BD4 000:246.132   OFL: SEGGER_FL_Start() N/A
+T3BD4 000:246.139   OFL: SEGGER_OPEN_Start() N/A
+T3BD4 000:246.146   OFL: SEGGER_FL_GetFlashInfo() N/A
+T3BD4 000:246.154   OFL: SEGGER_OPEN_GetFlashInfo() N/A
+T3BD4 000:246.161   OFL: SEGGER_FL_Verify() N/A
+T3BD4 000:246.168   OFL: SEGGER_FL_CheckBlank() N/A
+T3BD4 000:246.175   OFL: SEGGER_FL_Prepare() N/A
+T3BD4 000:246.182   OFL: SEGGER_FL_Restore() N/A
+T3BD4 000:246.189   OFL: SEGGER_FL_EraseChip() N/A
+T3BD4 000:246.197   OFL var <SEGGER_FL_GoIntEn>: N/A
+T3BD4 000:246.204   OFL var <SEGGER_FL_Flags>: N/A
+T3BD4 000:246.307   Flash bank @ 0x1FFF3100: SFL: Parsing sectorization info from ELF file
+T3BD4 000:246.317     FlashDevice.SectorInfo[0]: .SectorSize = 0x00000020, .SectorStartAddr = 0x00000000
+T3BD4 000:246.325   OFL: Init() present @ offset 0x00000189
+T3BD4 000:246.333   OFL: UnInit() present @ offset 0x000001ED
+T3BD4 000:246.340   OFL: EraseSector() present @ offset 0x00000217
+T3BD4 000:246.347   OFL: ProgramPage() present @ offset 0x00000223
+T3BD4 000:246.355   OFL: EraseChip() present @ offset 0x00000213
+T3BD4 000:246.362   OFL: BlankCheck() present @ offset 0x0000021D
+T3BD4 000:246.370   OFL: Verify() present @ offset 0x0000029D
+T3BD4 000:246.377   OFL: SEGGER_FL_Erase() N/A
+T3BD4 000:246.384   OFL: SEGGER_OPEN_Erase() N/A
+T3BD4 000:246.391   OFL: SEGGER_FL_Program() N/A
+T3BD4 000:246.399   OFL: SEGGER_OPEN_Program() N/A
+T3BD4 000:246.406   OFL: SEGGER_FL_Read() N/A
+T3BD4 000:246.413   OFL: SEGGER_OPEN_Read() N/A
+T3BD4 000:246.420   OFL: SEGGER_FL_CalcCRC() N/A
+T3BD4 000:246.427   OFL: SEGGER_OPEN_CalcCRC() N/A
+T3BD4 000:246.434   OFL: SEGGER_FL_Start() N/A
+T3BD4 000:246.442   OFL: SEGGER_OPEN_Start() N/A
+T3BD4 000:246.455   OFL: SEGGER_FL_GetFlashInfo() N/A
+T3BD4 000:246.462   OFL: SEGGER_OPEN_GetFlashInfo() N/A
+T3BD4 000:246.470   OFL: SEGGER_FL_Verify() N/A
+T3BD4 000:246.477   OFL: SEGGER_FL_CheckBlank() N/A
+T3BD4 000:246.484   OFL: SEGGER_FL_Prepare() N/A
+T3BD4 000:246.491   OFL: SEGGER_FL_Restore() N/A
+T3BD4 000:246.499   OFL: SEGGER_FL_EraseChip() N/A
+T3BD4 000:246.509   OFL var <SEGGER_FL_GoIntEn>: N/A
+T3BD4 000:246.516   OFL var <SEGGER_FL_Flags>: N/A
+T3BD4 000:246.533   Device "PY32F040XB" selected.
+T3BD4 000:246.782 - 0.987ms returns 0x00
+T3BD4 000:246.797 JLINK_ExecCommand("DisableConnectionTimeout", ...). 
+T3BD4 000:246.808   ERROR: Unknown command
+T3BD4 000:246.816 - 0.012ms returns 0x01
+T3BD4 000:246.824 JLINK_GetHardwareVersion()
+T3BD4 000:246.830 - 0.005ms returns 10000
+T3BD4 000:246.838 JLINK_GetDLLVersion()
+T3BD4 000:246.843 - 0.005ms returns 81600
+T3BD4 000:246.851 JLINK_GetOEMString(...)
+T3BD4 000:246.857 JLINK_GetFirmwareString(...)
+T3BD4 000:246.862 - 0.005ms 
+T3BD4 000:246.872 JLINK_GetDLLVersion()
+T3BD4 000:246.877 - 0.005ms returns 81600
+T3BD4 000:246.885 JLINK_GetCompileDateTime()
+T3BD4 000:246.890 - 0.005ms 
+T3BD4 000:246.898 JLINK_GetFirmwareString(...)
+T3BD4 000:246.903 - 0.005ms 
+T3BD4 000:246.911 JLINK_GetHardwareVersion()
+T3BD4 000:246.916 - 0.005ms returns 10000
+T3BD4 000:246.924 JLINK_GetSN()
+T3BD4 000:246.930 - 0.005ms returns -1
+T3BD4 000:246.938 JLINK_GetOEMString(...)
+T3BD4 000:246.984 JLINK_TIF_Select(JLINKARM_TIF_SWD)
+T3BD4 000:248.060 - 1.077ms returns 0x00
+T3BD4 000:248.072 JLINK_HasError()
+T3BD4 000:248.083 JLINK_SetSpeed(5000)
+T3BD4 000:248.436 - 0.353ms 
+T3BD4 000:248.738 JLINK_HasError()
+T3BD4 000:248.750 JLINK_SetResetType(JLINKARM_RESET_TYPE_NORMAL)
+T3BD4 000:248.756 - 0.005ms returns JLINKARM_RESET_TYPE_NORMAL
+T3BD4 000:248.762 JLINK_Reset()
+T3BD4 000:249.816   Found SW-DP with ID 0x0BC11477
+T3BD4 000:254.779   Old FW that does not support reading DPIDR via DAP jobs
+T3BD4 000:259.433   DPv0 detected
+T3BD4 000:259.452   CoreSight SoC-400 or earlier
+T3BD4 000:259.465   Scanning AP map to find all available APs
+T3BD4 000:262.561   AP[1]: Stopped AP scan as end of AP map has been reached
+T3BD4 000:262.577   AP[0]: AHB-AP (IDR: 0x04770031, ADDR: 0x00000000)
+T3BD4 000:262.586   Iterating through AP map to find AHB-AP to use
+T3BD4 000:267.687   AP[0]: Core found
+T3BD4 000:267.702   AP[0]: AHB-AP ROM base: 0xE00FF000
+T3BD4 000:270.313   CPUID register: 0x410CC601. Implementer code: 0x41 (ARM)
+T3BD4 000:270.336   Found Cortex-M0 r0p1, Little endian.
+T3BD4 000:270.870   -- Max. mem block: 0x00002290
+T3BD4 000:271.595   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T3BD4 000:272.133   CPU_ReadMem(4 bytes @ 0xE0002000)
+T3BD4 000:272.614   FPUnit: 4 code (BP) slots and 0 literal slots
+T3BD4 000:272.626   CPU_ReadMem(4 bytes @ 0xE000EDFC)
+T3BD4 000:273.111   CPU_ReadMem(4 bytes @ 0xE0001000)
+T3BD4 000:273.613   CPU_WriteMem(4 bytes @ 0xE0001000)
+T3BD4 000:274.123   CoreSight components:
+T3BD4 000:274.135   ROMTbl[0] @ E00FF000
+T3BD4 000:274.144   CPU_ReadMem(64 bytes @ 0xE00FF000)
+T3BD4 000:275.170   CPU_ReadMem(32 bytes @ 0xE000EFE0)
+T3BD4 000:275.863   [0][0]: E000E000 CID B105E00D PID 000BB008 SCS
+T3BD4 000:275.875   CPU_ReadMem(32 bytes @ 0xE0001FE0)
+T3BD4 000:276.622   [0][1]: E0001000 CID B105E00D PID 000BB00A DWT
+T3BD4 000:276.634   CPU_ReadMem(32 bytes @ 0xE0002FE0)
+T3BD4 000:277.424   [0][2]: E0002000 CID B105E00D PID 000BB00B FPB
+T3BD4 000:277.471   JLINK_GetResetTypeDesc
+T3BD4 000:277.477   - 0.006ms 
+T3BD4 000:277.485   Reset type: NORMAL (https://wiki.segger.com/J-Link_Reset_Strategies)
+T3BD4 000:277.493   CPU is running
+T3BD4 000:277.503   CPU_WriteMem(4 bytes @ 0xE000EDF0)
+T3BD4 000:277.999   CPU is running
+T3BD4 000:278.011   CPU_WriteMem(4 bytes @ 0xE000EDFC)
+T3BD4 000:278.472   Reset: Halt core after reset via DEMCR.VC_CORERESET.
+T3BD4 000:279.062   Reset: Reset device via AIRCR.SYSRESETREQ.
+T3BD4 000:279.076   CPU is running
+T3BD4 000:279.085   CPU_WriteMem(4 bytes @ 0xE000ED0C)
+T3BD4 000:332.188   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T3BD4 000:332.736   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T3BD4 000:337.510   CPU_WriteMem(4 bytes @ 0xE000EDFC)
+T3BD4 000:343.287   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T3BD4 000:348.123   CPU_WriteMem(4 bytes @ 0xE0002000)
+T3BD4 000:348.637   CPU_ReadMem(4 bytes @ 0xE000EDFC)
+T3BD4 000:349.110   CPU_ReadMem(4 bytes @ 0xE0001000)
+T3BD4 000:349.602   CPU_WriteMem(4 bytes @ 0xE0001000)
+T3BD4 000:350.140 - 101.378ms 
+T3BD4 000:350.206 JLINK_GetId()
+T3BD4 000:350.681 - 0.474ms returns 0x0BC11477
+T3BD4 000:354.109 JLINK_GetFirmwareString(...)
+T3BD4 000:354.134 - 0.024ms 
+T3BD4 001:620.537 JLINK_Close()
+T3BD4 001:621.037   CPU_ReadMem(4 bytes @ 0xE0001000)
+T3BD4 001:621.516   CPU_WriteMem(4 bytes @ 0xE0001000)
+T3BD4 001:622.067   CPU_WriteMem(4 bytes @ 0xE0001004)
+T3BD4 001:632.177 - 11.639ms
+T3BD4 001:632.199   
+T3BD4 001:632.204   Closed

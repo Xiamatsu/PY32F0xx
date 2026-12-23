@@ -7,7 +7,7 @@
 
 описание контроллеров можно почитать в шпаргалках<br>
 
-[PY32F002A_003_03](https://github.com/Xiamatsu/py32f002a_003_030)<br>
+[PY32F002A_003_030](https://github.com/Xiamatsu/py32f002a_003_030)<br>
 [PY32F002B](https://github.com/Xiamatsu/py32f002b)
 
 
@@ -16,13 +16,13 @@
 ├── Drivers                    # библиотеки 
 │   ├── BSP                      # шаблоны для примеров STK 
 │   ├── CMSIS
-│   ├── PY32F0xx_HAL_Driver      # PY32F002A+ только LL библиотека
+│   ├── PY32F0xx_HAL_Driver      # PY32F002A/F003/F030 только LL библиотека
 │   └── PY32F002B_HAL_Driver     # PY32F002B  только LL библиотека
 ├── JLinkDevices               # описание для JLink программ
 ├── Packs                      # файлы описания MCU для Keil и отладки  
 ├── STK_LL_Projects            # стандартные примеры StartKit для LL библиотеки
 ├── SVD                        # файлы описания MCU для отладки  
-├── _Projects                  # примеры и шаблоны независимые для Keil, IAR, VSCode
+├── _Projects                  # примеры (папка - всё включено по файлам)  ( Keil, IAR, VSCode )
 │   ├── F002B_coremark           # стандартный тест Coremark (удалось запустить 24K Flash, 3K RAM)   
 │   ├── F030_coremark            # стандартный тест Coremark   
 │   ├── F040_coremark            # стандартный тест Coremark (есть запуск в RAM)   
